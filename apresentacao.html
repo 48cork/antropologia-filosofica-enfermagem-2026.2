@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apresentação do curso — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:800px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.3rem;
+    line-height:1.2;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:20px 24px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  .objetivo ul{
+    margin:8px 0 0;
+    padding-left:20px;
+  }
+  .objetivo li{
+    margin-bottom:6px;
+  }
+  h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.5rem;
+    font-weight:600;
+    color:var(--ink);
+    margin:0 0 20px;
+  }
+  section{
+    margin-bottom:64px;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:32px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0;
+  }
+
+  /* --- roadmap: 16 encontros agrupados em 9 blocos --- */
+  .roadmap-wrap{
+    overflow-x:auto;
+    padding-bottom:8px;
+    margin-bottom:8px;
+    -webkit-overflow-scrolling:touch;
+  }
+  .roadmap-track{
+    display:flex;
+    gap:20px;
+    width:max-content;
+    padding:4px 2px 0;
+  }
+  .roadmap-block{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    flex:0 0 auto;
+  }
+  .roadmap-segments{
+    display:flex;
+    gap:4px;
+  }
+  .seg{
+    width:26px;
+    height:26px;
+    border-radius:5px;
+    background:var(--gold);
+    opacity:0.5;
+    color:var(--bg);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    font-weight:700;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .roadmap-label{
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:10.5px;
+    letter-spacing:0.03em;
+    color:var(--ink-muted);
+    line-height:1.4;
+    max-width:120px;
+  }
+  .roadmap-label b{
+    display:block;
+    color:var(--gold);
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+    font-size:10px;
+    margin-bottom:2px;
+  }
+  .roadmap-hint{
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:12px;
+    color:var(--ink-muted);
+    margin:0 0 24px;
+  }
+
+  /* --- grade de blocos --- */
+  .bloco-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    margin:32px 0 0;
+  }
+  .bloco-card{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    border-radius:2px;
+    padding:16px 18px;
+  }
+  .bloco-card .num{
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:10.5px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:6px;
+  }
+  .bloco-card h3{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.02rem;
+    font-weight:600;
+    margin:0 0 6px;
+    color:var(--ink);
+  }
+  .bloco-card p{
+    font-size:0.92rem;
+    color:var(--ink-muted);
+    margin:0;
+    font-family:"Inter", system-ui, sans-serif;
+    line-height:1.55;
+  }
+
+  /* --- conceito-guia --- */
+  .conceito-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin:24px 0 0;
+  }
+  .conceito-item{
+    background:var(--surface-2);
+    border-radius:2px;
+    padding:14px 16px;
+    border-left:3px solid var(--teal);
+  }
+  .conceito-item .autor{
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--teal);
+    font-weight:600;
+    margin-bottom:4px;
+    display:block;
+  }
+  .conceito-item p{
+    margin:0;
+    font-size:0.94rem;
+    color:var(--ink);
+  }
+
+  /* --- cronograma --- */
+  table.cronograma{
+    width:100%;
+    border-collapse:collapse;
+    margin:28px 0 0;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.9rem;
+  }
+  table.cronograma th{
+    text-align:left;
+    font-size:10.5px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--gold);
+    font-weight:600;
+    padding:0 12px 10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  table.cronograma td{
+    padding:12px 12px 12px 0;
+    border-bottom:1px solid var(--rule);
+    color:var(--ink);
+    vertical-align:top;
+    line-height:1.5;
+  }
+  table.cronograma tr:last-child td{border-bottom:none;}
+  table.cronograma td.data{
+    color:var(--ink-muted);
+    white-space:nowrap;
+  }
+
+  .cta{
+    background:var(--surface);
+    border-radius:4px;
+    padding:28px 26px;
+    text-align:center;
+    margin-top:8px;
+  }
+  .cta p{margin-bottom:14px;}
+  .cta p:last-child{margin-bottom:0;}
+  .cta a{
+    color:var(--gold);
+    text-decoration:none;
+    border-bottom:1px solid var(--gold);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.92rem;
+  }
+
+  @media (max-width: 640px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.75rem;}
+    .bloco-grid, .conceito-grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <div class="eyebrow">Apresentação do curso</div>
+  <h1>Bem-vindo ao curso</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Este documento em 3 minutos</strong>
+    <ul>
+      <li>Por que este curso de filosofia se apoia principalmente na sociologia.</li>
+      <li>Como os 16 encontros se organizam em 9 blocos temáticos.</li>
+      <li>Como funciona o projeto de prática que você vai desenvolver ao longo do semestre.</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2>O que é este curso</h2>
+    <p>Antropologia filosófica é, na origem, uma pergunta simples de enunciar e difícil de responder: o que é o humano? Filósofos clássicos buscaram essa resposta principalmente na razão individual — no que nos diferencia dos outros animais enquanto seres capazes de pensar e escolher. Este curso reconhece essa pergunta, mas escolhe buscar boa parte de suas respostas em outro lugar: na sociologia, no modo como a sociedade — não só a mente de cada pessoa — molda quem somos, o que sentimos como normal, e como cuidamos uns dos outros.</p>
+    <p>Essa escolha não é um desvio da ementa, é uma forma de levá-la a sério dentro de um curso de Enfermagem: quem vai cuidar de pessoas precisa entender o paciente, o colega de equipe e a si mesmo como seres formados por relações, hierarquias, desigualdades e estruturas sociais — não apenas como indivíduos isolados fazendo escolhas no vácuo. Por isso, depois de uma abertura filosófica breve nos dois primeiros encontros, o curso passa a se apoiar nos grandes autores da sociologia clássica, na bioética, e em pesquisa de campo real conduzida pelo próprio professor, incluindo um estudo com comunidades quilombolas e uma investigação sobre institucionalização psiquiátrica.</p>
+  </section>
+
+  <section>
+    <h2>Como o curso está organizado</h2>
+    <p>Os 16 encontros do semestre — três aulas cada — se agrupam em 9 blocos temáticos, numa progressão que vai do mais conceitual ao mais aplicado, fechando com uma síntese que reconecta tudo ao início do curso.</p>
+
+    <div class="roadmap-wrap">
+      <div class="roadmap-track">
+        <div class="roadmap-block">
+          <div class="roadmap-segments">
+            <span class="seg">1</span><span class="seg">2</span>
+          </div>
+          <div class="roadmap-label"><b>Bloco 1</b>Fundamentos</div>
+        </div>
+        <div class="roadmap-block">
+          <div class="roadmap-segments">
+            <span class="seg">3</span><span class="seg">4</span><span class="seg">5</span><span class="seg">6</span>
+          </div>
+          <div class="roadmap-label"><b>Bloco 2</b>Clássicos da sociologia</div>
+        </div>
+        <div class="roadmap-block">
+          <div class="roadmap-segments">
+            <span class="seg">7</span><span class="seg">8</span>
+          </div>
+          <div class="roadmap-label"><b>Bloco 3</b>Bioética</div>
+        </div>
+        <div class="roadmap-block">
+          <div class="roadmap-segments">
+            <span class="seg">9</span>
+          </div>
+          <div class="roadmap-label"><b>Bloco 4</b>Foucault</div>
+        </div>
+        <div class="roadmap-block">
+          <div class="roadmap-segments">
+            <span class="seg">10</span><span class="seg">11</span>
+          </div>
+          <div class="roadmap-label"><b>Bloco 5</b>Corpo, raça e estrutura social</div>
+        </div>
+        <div class="roadmap-block">
+          <div class="roadmap-segments">
+            <span class="seg">12</span>
+          </div>
+          <div class="roadmap-label"><b>Bloco 6</b>Pesquisa quilombola</div>
+        </div>
+        <div class="roadmap-block">
+          <div class="roadmap-segments">
+            <span class="seg">13</span><span class="seg">14</span>
+          </div>
+          <div class="roadmap-label"><b>Bloco 7</b>Institucionalização e crise psíquica</div>
+        </div>
+        <div class="roadmap-block">
+          <div class="roadmap-segments">
+            <span class="seg">15</span>
+          </div>
+          <div class="roadmap-label"><b>Bloco 8</b>Direito à saúde</div>
+        </div>
+        <div class="roadmap-block">
+          <div class="roadmap-segments">
+            <span class="seg">16</span>
+          </div>
+          <div class="roadmap-label"><b>Bloco 9</b>Síntese</div>
+        </div>
+      </div>
+    </div>
+    <p class="roadmap-hint">Cada número representa um encontro (três aulas). Arraste para o lado no celular para ver os nove blocos completos.</p>
+
+    <div class="bloco-grid">
+      <div class="bloco-card">
+        <div class="num">Bloco 1 · Encontros 1-2</div>
+        <h3>Fundamentos</h3>
+        <p>De Kant à guinada sociológica: por que buscamos a resposta sobre o humano na sociedade, não só na razão individual.</p>
+      </div>
+      <div class="bloco-card">
+        <div class="num">Bloco 2 · Encontros 3-6</div>
+        <h3>Clássicos da sociologia</h3>
+        <p>Marx, Weber, Durkheim e Bourdieu — as ferramentas conceituais que sustentam o restante do curso.</p>
+      </div>
+      <div class="bloco-card">
+        <div class="num">Bloco 3 · Encontros 7-8</div>
+        <h3>Bioética</h3>
+        <p>Potter, Jahr e o Relatório Belmont: a origem dos princípios éticos que orientam o cuidado.</p>
+      </div>
+      <div class="bloco-card">
+        <div class="num">Bloco 4 · Encontro 9</div>
+        <h3>Foucault</h3>
+        <p>Biopolítica, o nascimento do hospital e o olhar clínico — ponte entre filosofia e sociologia.</p>
+      </div>
+      <div class="bloco-card">
+        <div class="num">Bloco 5 · Encontros 10-11</div>
+        <h3>Corpo, raça e estrutura social</h3>
+        <p>Racialização do corpo e determinantes sociais da saúde no Brasil.</p>
+      </div>
+      <div class="bloco-card">
+        <div class="num">Bloco 6 · Encontro 12</div>
+        <h3>Pesquisa quilombola</h3>
+        <p>Pesquisa de campo própria do professor: corpo, território e saúde em comunidades quilombolas.</p>
+      </div>
+      <div class="bloco-card">
+        <div class="num">Bloco 7 · Encontros 13-14</div>
+        <h3>Institucionalização e crise psíquica</h3>
+        <p>O caso de Barbacena e uma comparação internacional sobre crise psíquica — eixo empírico central do curso.</p>
+      </div>
+      <div class="bloco-card">
+        <div class="num">Bloco 8 · Encontro 15</div>
+        <h3>Direito à saúde</h3>
+        <p>A construção do SUS, seus princípios e as barreiras reais de acesso ao cuidado.</p>
+      </div>
+      <div class="bloco-card">
+        <div class="num">Bloco 9 · Encontro 16</div>
+        <h3>Síntese</h3>
+        <p>Fechamento do curso e apresentação dos projetos de prática de cada estudante.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>O projeto de prática</h2>
+    <p>Ao longo do semestre, em paralelo às aulas, você vai desenvolver um pequeno projeto de campo: observar um ambiente real de cuidado (estágio, posto de saúde, enfermaria, ou o acompanhamento de um paciente ou familiar), realizar uma entrevista guiada por perguntas abertas com um profissional, paciente ou familiar, e usar <strong>um autor do curso como conceito-guia</strong> para interpretar o que você observou e ouviu.</p>
+    <p>Você escolhe o conceito-guia entre os quatro clássicos da sociologia e Foucault — não é obrigatório usar a pesquisa quilombola, o caso de Barbacena, nem o estudo comparativo internacional, que ficam como material de aula do professor.</p>
+
+    <div class="conceito-grid">
+      <div class="conceito-item">
+        <span class="autor">Marx</span>
+        <p>O trabalho em saúde como possível fonte de alienação — para quem cuida ou para quem é reduzido a "caso".</p>
+      </div>
+      <div class="conceito-item">
+        <span class="autor">Weber</span>
+        <p>Que tipo de dominação — tradicional, carismática, racional-legal — organiza a autoridade no ambiente observado.</p>
+      </div>
+      <div class="conceito-item">
+        <span class="autor">Durkheim</span>
+        <p>Como a solidariedade — mecânica ou orgânica — aparece, ou falha, no cuidado observado.</p>
+      </div>
+      <div class="conceito-item">
+        <span class="autor">Bourdieu</span>
+        <p>O corpo como capital incorporado: como a classe social se manifesta na forma como o paciente é tratado ou se apresenta.</p>
+      </div>
+      <div class="conceito-item">
+        <span class="autor">Foucault</span>
+        <p>O "olhar clínico" em ação: quando o paciente vira caso, e quando isso é revertido.</p>
+      </div>
+    </div>
+
+    <table class="cronograma">
+      <thead>
+        <tr><th>Checkpoint</th><th>Data</th><th>O que entrega</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>C1 — Ambiente e conceito-guia</td>
+          <td class="data">27/10 (Enc. 8)</td>
+          <td>Ambiente de observação definido + autor escolhido, com justificativa breve (3-5 linhas).</td>
+        </tr>
+        <tr>
+          <td>C2 — Observação de campo</td>
+          <td class="data">17/11 (Enc. 11)</td>
+          <td>Registro de campo: o que você viu, quem estava presente, primeiras impressões (ainda sem entrevista).</td>
+        </tr>
+        <tr>
+          <td>C3 — Entrevista guiada</td>
+          <td class="data">01/12 (Enc. 13)</td>
+          <td>Transcrição ou registro da entrevista — perguntas abertas primeiro, fechadas como retomada.</td>
+        </tr>
+        <tr>
+          <td>C4 — Rascunho da análise</td>
+          <td class="data">08/12 (Enc. 14)</td>
+          <td>Texto conectando observação, entrevista e conceito-guia escolhido (rascunho, não versão final).</td>
+        </tr>
+        <tr>
+          <td>Entrega final + Seminário</td>
+          <td class="data">15/12 (Enc. 15)</td>
+          <td>Texto final (2-4 páginas) e apresentação de 5-8 minutos em seminário.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="caso">
+      <strong>Antes de começar</strong>
+      <p>Toda observação e entrevista em ambiente de saúde exige anonimização do paciente ou profissional e consentimento verbal claro antes da entrevista — sem fotos ou gravações sem autorização explícita. As regras completas de conduta e ética estão no <strong>Manual de Boas Práticas</strong>, documento que acompanha esta apresentação.</p>
+    </div>
+  </section>
+
+  <div class="cta">
+    <p>Este é um curso que pede observação, escuta e disposição para questionar o que parece "óbvio" no cuidado em saúde. Esperamos que ele mude, ainda que um pouco, o seu jeito de olhar para quem você vai cuidar.</p>
+    <p><a href="aulas/index.html">Ver o índice das 48 aulas →</a></p>
+    <p><a href="manual-boas-praticas.html">Ler o Manual de Boas Práticas →</a></p>
+  </div>
+
+</div>
+</body>
+</html>

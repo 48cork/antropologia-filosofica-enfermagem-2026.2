@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O que é o humano? — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:6.25%; /* encontro 1 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 1 · Encontro 1 · Aula 1</div>
+  <h1>O que é o humano? De Kant à leitura sociológica do humano como ser social</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Apresentar, de forma breve, a pergunta "o que é o homem?" tal como formulada por Kant, e mostrar por que este curso vai buscar boa parte de suas respostas não na filosofia pura, mas na leitura sociológica do humano como ser social.
+  </div>
+
+  <p>Toda profissão que lida com pessoas carrega, mesmo sem formalizar, uma resposta implícita para uma pergunta enorme: o que é, afinal, um ser humano? Quando um profissional de enfermagem decide o que é "cuidado adequado", quando avalia se um paciente está "bem" ou "mal", quando escolhe entre respeitar uma vontade do paciente ou seguir um protocolo, ele está operando com alguma ideia — quase sempre não dita — do que significa ser humano. Este curso começa exatamente aí: perguntando o que já perguntamos sem perceber toda vez que cuidamos de alguém.</p>
+
+  <p>O filósofo alemão Immanuel Kant (1724-1804) tratou essa pergunta como a mais importante de todas. Para ele, a filosofia podia ser resumida em quatro perguntas: o que posso saber? O que devo fazer? O que me é permitido esperar? E, por fim, a pergunta que engloba as três anteriores — o que é o homem? Na obra <em>Antropologia de um Ponto de Vista Pragmático</em> (1798), Kant não tenta responder isso como um biólogo, descrevendo o corpo humano, nem como um teólogo, falando de alma. Ele quer entender o ser humano como um ser que age, que se relaciona com os outros, que se constrói através de suas escolhas — daí o termo "pragmático": não é o humano em abstrato, mas o humano em ação, na vida prática, em sociedade.</p>
+
+  <p>Essa abertura kantiana é útil como ponto de partida, mas — e é importante dizer isso já na primeira aula — não é o centro deste curso. Kant pergunta pelo humano principalmente a partir da razão: o que nos diferencia dos outros animais é a capacidade de agir por princípios morais que escolhemos, não apenas por instinto. É uma resposta poderosa, mas incompleta. Ela corre o risco de tratar o ser humano como se ele existisse isolado, como uma mente pensante que depois, secundariamente, entra em contato com outras pessoas. Quem trabalha em saúde sabe, na prática, que não é bem assim: ninguém adoece, sofre, se cura ou morre isolado de uma teia de relações, expectativas e regras que vêm de fora dele.</p>
+
+  <p>É por isso que, já nesta primeira aula, vamos anunciar o movimento que vai guiar todo o curso: sair de uma pergunta centrada apenas na razão individual e caminhar em direção a uma leitura sociológica do humano. Essa leitura não nega que pensamos e escolhemos — ela acrescenta algo que a filosofia de Kant deixa em segundo plano: que pensamos e escolhemos <em>com</em> ferramentas que a sociedade nos deu antes de perguntarmos se as queríamos. A língua em que pensamos, os valores que consideramos óbvios, o que aprendemos a sentir como vergonha ou como orgulho, o que consideramos "saudável" ou "doente" — nada disso nasce só de dentro de nós. Isso não diminui a importância da razão individual; apenas mostra que ela sempre opera dentro de um cenário que não escolhemos sozinhos.</p>
+
+  <p>Essa mudança de foco — de "o humano pensa e escolhe" para "o humano é também produto da sociedade em que nasceu" — é o que os sociólogos clássicos que vamos estudar nas próximas semanas (Marx, Weber, Durkheim, Bourdieu) desenvolveram com muito mais detalhe do que a filosofia tradicional. Cada um deles, à sua maneira, mostra como aquilo que parece mais "individual" e mais "natural" em nós — nosso corpo, nosso trabalho, nossas certezas morais, nosso jeito de nos relacionar com a doença — é atravessado por forças sociais que nos ultrapassam. Essa é a guinada que a próxima aula deste mesmo encontro vai detalhar.</p>
+
+  <p>Por que começar assim, com filosofia, se o curso é essencialmente sociológico? Porque toda pergunta sociológica sobre o humano é, no fundo, uma resposta a uma pergunta filosófica mais antiga. Não dá para entender por que a sociologia importa para o cuidado sem primeiro reconhecer a pergunta que ela está respondendo de um jeito diferente da filosofia. Kant nos dá o ponto de partida — a pergunta "o que é o homem?" como pergunta central — mas o restante do curso vai buscar a resposta em outro lugar: não dentro da mente isolada, mas nas relações, nas estruturas e nas instituições que moldam quem cada pessoa se torna, inclusive dentro de um hospital, de uma enfermaria, de uma consulta.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Uma técnica de enfermagem recém-formada atende, no mesmo plantão, dois pacientes com a mesma dor lombar. O primeiro, um homem de meia-idade, verbaliza a dor abertamente, pede analgésico sem constrangimento e questiona o tempo de espera. O segundo, uma mulher idosa, minimiza a dor várias vezes ("não é nada, já passa"), e só quando questionada diretamente admite que a dor é forte havia dois dias.</p>
+    <p>A diferença de comportamento não vem de uma "natureza humana" única e igual para os dois. Vem de histórias de vida diferentes, de papéis sociais diferentes que cada um aprendeu a ocupar, de expectativas diferentes sobre o que é "certo" expressar. Reconhecer isso — em vez de simplesmente concluir que um sente mais dor que o outro — já é dar o primeiro passo da guinada sociológica que este encontro começa a apresentar.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Antes desta aula, qual era a sua resposta implícita para "o que é o humano"? Ela vinha mais da biologia, da religião, do senso comum ou de alguma outra fonte?</li>
+      <li>Kant via a razão individual como o traço central do humano. Que limites essa ideia pode ter quando aplicada a um paciente em situação de vulnerabilidade extrema, como alguém inconsciente ou com deficiência cognitiva severa?</li>
+      <li>Dê um exemplo, da sua própria experiência (estágio, família, vida pessoal), de uma "escolha individual" que, olhando com mais atenção, era na verdade fortemente moldada por expectativas sociais.</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

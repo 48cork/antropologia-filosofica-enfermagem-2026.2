@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O Relatório Belmont e os princípios da bioética — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:50%; /* encontro 8 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 3 · Encontro 8 · Aula 1</div>
+  <h1>O Relatório Belmont (1978) e os princípios da bioética</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Conhecer a origem histórica do Relatório Belmont e os três princípios éticos fundamentais que ele estabeleceu para a pesquisa com seres humanos, princípios que depois se tornaram a base mais influente da bioética como campo aplicado.
+  </div>
+
+  <p>No encontro anterior, vimos como a bioética nasce de uma preocupação com o descompasso entre o avanço tecnocientífico e a reflexão ética que deveria acompanhá-lo. Hoje vamos conhecer o documento que, mais do que qualquer outro, transformou essa preocupação geral em princípios concretos, aplicáveis, capazes de orientar decisões reais: o Relatório Belmont, publicado nos Estados Unidos em 1978.</p>
+
+  <p>O relatório nasce de um contexto histórico grave: décadas de denúncias e investigações sobre pesquisas médicas conduzidas com seres humanos sem o devido cuidado ético. Entre elas, casos amplamente documentados de estudos em que participantes vulneráveis — muitas vezes pessoas pobres, presas, institucionalizadas ou de grupos socialmente marginalizados — foram submetidos a procedimentos de pesquisa sem consentimento adequado, sem informação clara sobre os riscos, e sem qualquer benefício direto revertido a eles. Diante da gravidade dessas denúncias, o governo dos Estados Unidos criou uma comissão nacional para revisar os princípios éticos que deveriam orientar toda pesquisa com seres humanos. O documento resultante, batizado com o nome do centro de conferências onde parte das discussões ocorreu, ficou conhecido como Relatório Belmont.</p>
+
+  <p>O Relatório Belmont estabelece três princípios éticos fundamentais, que se tornariam, nas décadas seguintes, a espinha dorsal de praticamente toda a reflexão bioética institucionalizada em todo o mundo. O primeiro é o princípio do <strong>respeito pelas pessoas</strong>, que se desdobra em duas exigências: reconhecer a autonomia dos indivíduos capazes de tomar suas próprias decisões, e oferecer proteção especial a pessoas com autonomia diminuída — crianças, pessoas com certas condições cognitivas, populações institucionalizadas. Esse princípio é a base direta do que hoje chamamos de consentimento informado: ninguém deve ser submetido a um procedimento de pesquisa ou tratamento sem compreender, de forma clara e acessível, do que se trata, e sem ter a liberdade real de aceitar ou recusar.</p>
+
+  <p>O segundo princípio é a <strong>beneficência</strong>, entendida não apenas como "fazer o bem", mas de forma mais específica como a obrigação de maximizar os benefícios possíveis e minimizar os danos possíveis de qualquer intervenção — o que exige uma avaliação cuidadosa e honesta da relação entre riscos e benefícios antes de qualquer procedimento, seja de pesquisa, seja de tratamento. O terceiro princípio é a <strong>justiça</strong>, entendida como a distribuição equitativa dos ônus e dos benefícios de uma pesquisa ou de um tratamento entre diferentes grupos sociais — um princípio nascido diretamente da constatação histórica de que os riscos das pesquisas médicas recaíam desproporcionalmente sobre populações vulneráveis, enquanto os benefícios dos avanços científicos resultantes beneficiavam, com frequência, grupos sociais mais privilegiados.</p>
+
+  <p>Vale notar uma continuidade importante com o restante do curso: os três princípios do Relatório Belmont não surgem de um vácuo filosófico abstrato — eles respondem diretamente a uma constatação sociológica, muito próxima do que estudamos no Bloco 2: que a desigualdade social se reproduz também na forma como riscos e benefícios científicos são distribuídos entre diferentes grupos. O princípio da justiça, em especial, é uma resposta direta a essa constatação. Essa conexão entre ética e desigualdade social vai reaparecer, com mais força ainda, quando o curso chegar aos temas de racialização do corpo e determinantes sociais da saúde, mais adiante.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um hospital universitário conduz um estudo clínico testando um novo protocolo de tratamento. A equipe de pesquisa, seguindo rigorosamente os três princípios do Relatório Belmont, garante que cada participante receba uma explicação clara e acessível sobre o estudo (respeito pelas pessoas), que os riscos do protocolo tenham sido cuidadosamente avaliados frente aos benefícios esperados (beneficência), e que os participantes recrutados representem uma diversidade real de perfis sociais, sem concentrar os riscos da pesquisa apenas em grupos mais vulneráveis (justiça).</p>
+    <p>O caso ilustra como os três princípios, quando aplicados juntos e com seriedade, funcionam como um sistema de proteção que impede a repetição de práticas históricas que motivaram a criação do próprio relatório — casos em que participantes vulneráveis eram recrutados justamente por terem menor capacidade de recusar ou questionar o procedimento.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Por que o princípio da justiça, tal como formulado no Relatório Belmont, é também, de certa forma, um princípio sociológico, e não apenas ético-filosófico?</li>
+      <li>Pense num procedimento de saúde comum (uma vacina, um exame, uma cirurgia). Como os três princípios do Relatório Belmont (respeito, beneficência, justiça) se aplicam a ele na prática?</li>
+      <li>Você consegue imaginar uma situação atual, mesmo fora da pesquisa clínica formal, em que algum dos três princípios do Relatório Belmont não é respeitado? Descreva.</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

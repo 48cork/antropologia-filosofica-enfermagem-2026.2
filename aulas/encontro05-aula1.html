@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Durkheim: fato social — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:31.25%; /* encontro 5 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 2 · Encontro 5 · Aula 1</div>
+  <h1>Durkheim: fato social — o que nos ultrapassa e nos constrange</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Compreender o conceito de fato social em Émile Durkheim e reconhecer como normas, rotinas e expectativas que parecem "naturais" no ambiente de saúde são, na verdade, construções sociais externas ao indivíduo — coercitivas, mas geralmente invisíveis.
+  </div>
+
+  <p>Antes de entrar num plantão, um profissional de enfermagem veste um jaleco, prende o cabelo, lava as mãos de um jeito específico, fala com o paciente num tom mais baixo do que falaria com um amigo. Nada disso foi inventado por ele naquele momento. Ele nasceu numa sociedade em que essas regras já existiam prontas, aprendeu a segui-las sem que ninguém precisasse explicar por quê, e vai segui-las mesmo que, num dia de cansaço, preferisse fazer diferente. Foi justamente esse tipo de fenômeno — regra que existe antes de nós, que nos é ensinada, e que nos pressiona a obedecer mesmo sem imposição física — que o sociólogo francês Émile Durkheim (1858-1917) colocou no centro de sua obra, sob o nome de <em>fato social</em>.</p>
+
+  <p>Em <em>As Regras do Método Sociológico</em> (1895), Durkheim definiu o fato social por três características que, juntas, formam um teste simples: primeiro, ele é <strong>exterior</strong> ao indivíduo — existia antes de você nascer e vai continuar existindo depois. Segundo, ele é <strong>coercitivo</strong> — mesmo sem ninguém apontar uma arma, você sente o peso de segui-lo, e vai sentir resistência (olhares, reprovação, até punição formal) se decidir ignorá-lo. Terceiro, ele é <strong>geral</strong> — não é um capricho seu, é compartilhado por todo um grupo. A língua que falamos, as leis que seguimos, os horários que cumprimos, os protocolos que executamos: todos passam nesse teste. Durkheim insistia num ponto que na época soava radical e ainda hoje incomoda: fatos sociais devem ser estudados "como coisas" — não como ideias que estão na cabeça de cada um, mas como fenômenos que existem fora do indivíduo e podem ser observados objetivamente, do mesmo jeito que um biólogo observa um organismo.</p>
+
+  <p>Para quem vai trabalhar em saúde, essa lente muda a forma de olhar para coisas que parecem simplesmente "como as coisas são". Um protocolo de biossegurança, um horário de visita, a hierarquia entre médico e equipe de enfermagem, o próprio jaleco branco — nada disso é natural no sentido de "vem do corpo" ou "é assim porque é assim". São fatos sociais: foram construídos historicamente, são ensinados a cada novo profissional que entra na área, e pesam sobre cada um com força real, mesmo sem ninguém precisar mandar explicitamente. Se um estagiário chega sem jaleco, ele sente o fato social na pele — através do olhar de reprovação dos colegas, antes mesmo de qualquer chefia dizer algo.</p>
+
+  <p>Durkheim também usou essa ideia de fato social pra entender algo que interessa diretamente a quem cuida de pessoas: por que sociedades diferentes lidam de formas tão diferentes com a doença, a morte, o sofrimento. Se essas reações fossem apenas biológicas — o corpo reagindo à dor, e pronto — esperaríamos ver reações parecidas em qualquer lugar do mundo. Mas não é isso que acontece. O jeito de velar um morto, o que se considera um cuidado "adequado" para uma criança doente, quem tem autoridade para decidir um tratamento — tudo isso varia de sociedade para sociedade, porque não vem só do corpo: vem também da estrutura social em que aquele corpo está inserido. É esse tipo de variação social da doença e do cuidado que vamos aprofundar nas próximas duas aulas deste encontro, com os conceitos de solidariedade e de saúde coletiva.</p>
+
+  <p>Um ponto de atenção que vale carregar para o resto do curso: reconhecer um fato social não é o mesmo que aceitá-lo sem questionar. Durkheim descrevia como a sociedade funciona, não estava dizendo que tudo que é socialmente estabelecido é bom ou justo. Um hospital pode ter um fato social — por exemplo, uma hierarquia rígida que silencia a equipe de enfermagem diante de decisões médicas — que é real, pesa, constrange, mas que também pode e deve ser questionado. Entender que algo é um fato social é o primeiro passo para poder, coletivamente, mudá-lo.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Numa unidade de saúde, existe uma regra não escrita: a equipe de enfermagem não questiona diretamente uma prescrição médica na frente do paciente, mesmo quando percebe um possível equívoco. Ninguém assinou essa regra em nenhum documento. Ela foi aprendida por observação, reforçada por olhares de reprovação nas raras vezes em que alguém a quebrou, e é seguida por praticamente toda a equipe, em praticamente todos os plantões.</p>
+    <p>Pelo critério de Durkheim, essa regra é um fato social perfeito: é exterior a qualquer profissional individual (ninguém a inventou sozinho), é coercitiva (há custo social real em quebrá-la) e é geral (a maior parte da equipe reproduz o mesmo comportamento). Ela não está escrita em nenhum manual de procedimentos — e ainda assim organiza o comportamento da equipe com mais força do que muitas regras que estão escritas.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Escolha uma norma social do seu cotidiano — dentro ou fora de um ambiente de saúde — e teste se ela passa pelos três critérios de Durkheim: exterior, coercitiva e geral. Explique seu raciocínio para cada critério.</li>
+      <li>Durkheim dizia que fatos sociais devem ser estudados "como coisas", de forma objetiva. Existe algum risco em tratar rotinas de cuidado como "coisas" fixas, sem espaço para questionamento? Como equilibrar as duas coisas?</li>
+      <li>Cite um fato social do ambiente de saúde que você acredita que deveria mudar. O que tornaria essa mudança difícil, segundo a lógica de Durkheim — mesmo que a maioria das pessoas concordasse com ela?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

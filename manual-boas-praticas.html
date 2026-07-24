@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual de Boas Práticas — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:800px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.3rem;
+    line-height:1.2;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:20px 24px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.5rem;
+    font-weight:600;
+    color:var(--ink);
+    margin:0 0 8px;
+  }
+  .section-num{
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--teal);
+    font-weight:600;
+    margin-bottom:10px;
+  }
+  section{
+    margin-bottom:60px;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  ul.lista, ol.lista{
+    margin:0 0 22px;
+    padding-left:22px;
+  }
+  ul.lista li, ol.lista li{
+    margin-bottom:12px;
+    font-size:1.05rem;
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:32px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child, .caso ul:last-child{margin-bottom:0;}
+  .caso ul{
+    margin:0;
+    padding-left:20px;
+  }
+  .caso li{
+    margin-bottom:8px;
+    font-size:1rem;
+  }
+  .aviso{
+    background:var(--surface);
+    border:1px solid var(--rule);
+    border-left:3px solid var(--gold);
+    padding:16px 20px;
+    border-radius:2px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.88rem;
+    color:var(--ink-muted);
+    margin:20px 0 0;
+  }
+  .aviso strong{color:var(--gold);}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0;
+  }
+  table.regras{
+    width:100%;
+    border-collapse:collapse;
+    margin:24px 0 0;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.92rem;
+  }
+  table.regras th{
+    text-align:left;
+    font-size:10.5px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--gold);
+    font-weight:600;
+    padding:0 12px 10px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  table.regras td{
+    padding:14px 12px 14px 0;
+    border-bottom:1px solid var(--rule);
+    color:var(--ink);
+    vertical-align:top;
+    line-height:1.5;
+  }
+  table.regras tr:last-child td{border-bottom:none;}
+  table.regras td.ocorrencia{
+    font-family:"Fraunces", Georgia, serif;
+    font-weight:600;
+    color:var(--ink);
+    white-space:nowrap;
+  }
+  .cta{
+    background:var(--surface);
+    border-radius:4px;
+    padding:28px 26px;
+    text-align:center;
+    margin-top:8px;
+  }
+  .cta p{margin-bottom:14px;}
+  .cta p:last-child{margin-bottom:0;}
+  .cta a{
+    color:var(--gold);
+    text-decoration:none;
+    border-bottom:1px solid var(--gold);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.92rem;
+  }
+  @media (max-width: 640px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.75rem;}
+    table.regras{font-size:0.85rem;}
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <div class="eyebrow">Documento do curso</div>
+  <h1>Manual de Boas Práticas</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Antes de tudo</strong>
+    Este manual não é uma lista de proibições — é um combinado de convivência. Ele existe para que a sala de aula funcione bem para todo mundo, e para que a observação e a entrevista que você vai realizar no seu projeto de prática respeitem, de forma séria, as pessoas que vão te receber num ambiente de cuidado real.
+  </div>
+
+  <section>
+    <div class="section-num">01</div>
+    <h2>Frequência</h2>
+    <p>A frequência mínima exigida segue a norma padrão da UFCG: comparecimento a, no mínimo, 75% das aulas ministradas no semestre. Faltas abaixo desse percentual levam à reprovação por frequência, independentemente do desempenho nas avaliações.</p>
+    <div class="aviso"><strong>[confirmar com a coordenação]</strong> — este documento assume o percentual padrão institucional. Confirme com a coordenação do curso se há alguma especificidade para esta disciplina (ex.: exigência de frequência diferenciada para atividades de campo do projeto de prática) antes de divulgar a versão final aos estudantes.</div>
+  </section>
+
+  <section>
+    <div class="section-num">02</div>
+    <h2>Uso de celular em sala</h2>
+    <p>O celular pode ser uma ferramenta útil em aula — para fotografar um slide, cronometrar uma atividade em grupo, ou consultar rapidamente uma referência citada em discussão. Ele deixa de ser bem-vindo quando vira distração: conversas, redes sociais ou chamadas durante a exposição do professor ou a fala de um colega.</p>
+    <p>Fora da sala de aula, durante a observação de campo e a entrevista do seu projeto de prática, a regra é mais estrita: o celular só deve ser usado para fotos ou gravações se houver autorização explícita da pessoa observada ou entrevistada — nunca por padrão. Essa regra está detalhada na seção seguinte.</p>
+  </section>
+
+  <section>
+    <div class="section-num">03</div>
+    <h2>Ética na prática de observação e entrevista</h2>
+    <p>Seu projeto de prática pede que você observe um ambiente real de cuidado e converse com uma pessoa real — um profissional, um paciente ou um familiar. Isso exige mais cuidado ético do que um trabalho puramente teórico, porque envolve a privacidade e a dignidade de alguém que confiou em você ao aceitar participar.</p>
+
+    <div class="caso">
+      <strong>Regras obrigatórias</strong>
+      <ul>
+        <li><strong>Consentimento verbal claro antes da entrevista.</strong> Explique, com suas próprias palavras, o que é o projeto, por que você está ali, e pergunte se a pessoa concorda em conversar. Se ela hesitar ou recusar, respeite — sem insistir e sem constranger.</li>
+        <li><strong>Anonimização de paciente e profissional.</strong> Use nomes fictícios no seu texto final. Não identifique a unidade de saúde específica se a informação for sensível (por exemplo, um caso que possa expor a pessoa a julgamento ou constrangimento).</li>
+        <li><strong>Sem fotos ou gravações sem autorização explícita.</strong> Isso vale tanto para imagens quanto para áudio. Se a pessoa não autorizar formalmente, registre por escrito, de memória, logo após a conversa — e ainda assim mantenha a anonimização.</li>
+        <li><strong>Direito de recuo.</strong> A pessoa entrevistada pode, a qualquer momento, pedir para não responder a uma pergunta, interromper a entrevista, ou pedir que uma informação específica não seja usada no seu texto. Esse pedido é definitivo e não deve ser negociado.</li>
+      </ul>
+    </div>
+
+    <p>Vale lembrar também de um cuidado mais simples, mas igualmente importante: trate a pessoa que te recebeu com gratidão. Ela não tem obrigação nenhuma de participar do seu trabalho acadêmico — está fazendo isso porque aceitou, geralmente por generosidade. Um agradecimento sincero ao final da conversa, e o compromisso de não usar o que foi dito para nenhum outro fim além do projeto desta disciplina, fazem parte do mesmo cuidado ético que este curso pede que você aprenda a ter com qualquer pessoa sob seus cuidados no futuro.</p>
+
+    <p>Essas regras não são um obstáculo burocrático ao seu projeto — são, na prática, o mesmo tipo de cuidado que este curso discute em sala desde o primeiro encontro: reconhecer que, por trás de qualquer observação ou "caso", existe uma pessoa inteira, com uma história que merece respeito.</p>
+  </section>
+
+  <section>
+    <div class="section-num">04</div>
+    <h2>Conduta em sala</h2>
+    <p>Aulas funcionam melhor quando todo mundo consegue ouvir, participar e ser ouvido. Comportamentos que atrapalham esse ambiente — como conversas paralelas persistentes, uso indevido do celular já orientado antes, ou desrespeito a colegas e ao professor durante a discussão — podem receber uma advertência.</p>
+    <p>A regra de aplicação é progressiva: a primeira advertência é sempre um aviso verbal, sem qualquer impacto na nota. A partir da segunda advertência, cada nova ocorrência gera um desconto de 0,5 ponto na nota de participação, de forma cumulativa ao longo do semestre.</p>
+
+    <table class="regras">
+      <thead>
+        <tr><th>Ocorrência</th><th>Consequência</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="ocorrencia">1ª advertência</td>
+          <td>Aviso verbal. Sem desconto na nota.</td>
+        </tr>
+        <tr>
+          <td class="ocorrencia">2ª advertência</td>
+          <td>Desconto de 0,5 ponto na nota de participação.</td>
+        </tr>
+        <tr>
+          <td class="ocorrencia">3ª advertência e seguintes</td>
+          <td>Desconto adicional de 0,5 ponto por ocorrência, cumulativo com as anteriores.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>O objetivo dessa progressão não é punir na primeira falha — é dar espaço para que um deslize pontual seja corrigido antes de virar hábito, mantendo ao mesmo tempo uma consequência real para quem repete o comportamento depois de já ter sido avisado.</p>
+  </section>
+
+  <div class="cta">
+    <p>Este manual acompanha a <strong>Apresentação do curso</strong>. Em caso de dúvida sobre qualquer regra aqui descrita, procure o professor antes de iniciar sua observação de campo.</p>
+    <p><a href="apresentacao.html">← Voltar para a Apresentação do curso</a></p>
+  </div>
+
+</div>
+</body>
+</html>

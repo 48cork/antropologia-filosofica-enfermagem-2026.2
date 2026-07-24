@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manicômios e instituições totais — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:81.25%; /* encontro 13 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 7 · Encontro 13 · Aula 1</div>
+  <h1>Manicômios e institucionalização: o que a sociologia das instituições totais ensina</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Compreender o conceito sociológico de instituição total e como ele ajuda a explicar os efeitos que ambientes fechados e totalizantes, como manicômios e outros espaços de internação prolongada, produzem sobre a identidade e a dignidade das pessoas internadas.
+  </div>
+
+  <p>Entramos agora no bloco que constitui o eixo empírico central deste curso: a institucionalização e a crise psíquica, temas que vamos aprofundar ao longo dos Encontros 13 e 14 a partir de um caso histórico brasileiro grave e de uma pesquisa comparativa internacional. Antes de chegar a esses casos concretos, esta primeira aula apresenta uma ferramenta conceitual da sociologia que ajuda a entender por que certos tipos de instituição produzem efeitos tão particulares sobre quem é internado nelas: o conceito de instituição total.</p>
+
+  <p>Uma instituição total é um tipo específico de organização social — descrita pela sociologia a partir de estudos sobre manicômios, prisões, quartéis e conventos, entre outros exemplos — caracterizada por reunir, num mesmo espaço fechado, todas as dimensões da vida de um grupo de pessoas: onde dormem, onde comem, onde trabalham, onde se divertem (quando podem). Tudo isso acontece sob uma mesma autoridade central, que impõe um único conjunto de regras rígidas, sem a separação que normalmente existe, na vida cotidiana fora dessas instituições, entre esses diferentes espaços e diferentes autoridades. Um trabalhador comum tem um chefe no trabalho, mas volta para casa à noite, onde as regras são diferentes; um estudante segue as normas da escola durante o dia, mas tem outra vida fora dela. Numa instituição total, essa separação desaparece: a mesma autoridade organiza cada momento do dia, em cada espaço, sem alternativa nem escape.</p>
+
+  <p>Esse tipo de organização produz um efeito que a sociologia chama, às vezes, de mortificação do eu: o processo pelo qual a identidade pessoal do indivíduo — construída ao longo da vida através de escolhas, relações, pertences, papéis sociais diversos — é progressivamente apagada ou substituída pela identidade que a instituição lhe atribui. Isso acontece através de mecanismos concretos e bem documentados: a retirada de pertences pessoais, a substituição do nome próprio por um número ou categoria administrativa, a imposição de uma rotina uniforme que elimina qualquer espaço de escolha individual, e a exposição constante ao olhar e ao controle de outras pessoas, sem privacidade real. Manicômios, historicamente, foram um dos exemplos mais extremos e mais estudados desse tipo de processo — não porque a internação psiquiátrica seja, em si, inevitavelmente desumanizadora, mas porque, na prática histórica de muitas instituições, ela frequentemente foi organizada exatamente segundo essa lógica de instituição total.</p>
+
+  <p>É importante distinguir, com cuidado, dois níveis diferentes de análise aqui. Por um lado, existe uma necessidade legítima, em determinados casos clínicos graves, de algum tipo de cuidado intensivo e estruturado para pessoas em crise psíquica severa — essa necessidade não desaparece só porque reconhecemos os riscos da institucionalização total. Por outro lado, existe o risco real, documentado historicamente em muitos países, de que essa necessidade legítima de cuidado seja distorcida numa lógica de controle total que ultrapassa em muito o que seria clinicamente necessário, produzindo sofrimento adicional, isolamento social permanente e perda da identidade pessoal, sem que isso traga qualquer benefício terapêutico real para quem está internado.</p>
+
+  <p>Essa ferramenta conceitual prepara diretamente o terreno para a próxima aula deste encontro, que vai apresentar um dos exemplos mais graves e mais documentados desse segundo risco na história brasileira: o Hospital Colônia de Barbacena, em Minas Gerais, que funcionou por décadas como uma instituição total no sentido mais extremo e trágico do termo, e que ficou conhecido, através do trabalho de investigação jornalística que estudaremos, como o "Holocausto Brasileiro".</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um estudante de enfermagem, durante estágio numa enfermaria psiquiátrica de longa permanência, observa que pacientes internados há muitos anos vestem uniformes idênticos, seguem uma rotina rigidamente padronizada de horários, e raramente são chamados pelo próprio nome, sendo identificados principalmente pelo número do leito. Ele percebe, ao aplicar o conceito de instituição total, que muitos aspectos daquela rotina — ainda que a instituição tenha, em tese, propósito terapêutico — reproduzem exatamente os mecanismos de mortificação do eu descritos pela sociologia: perda de pertences pessoais, uniformização, apagamento do nome próprio.</p>
+    <p>Essa constatação não significa que o hospital seja necessariamente malintencionado, mas revela como práticas institucionais consolidadas ao longo do tempo podem, sem questionamento constante, reproduzir uma lógica de instituição total que vai além do que qualquer necessidade clínica real justificaria.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Você consegue identificar, na sua própria experiência ou em relatos que conhece, algum elemento de "mortificação do eu" (perda de pertences, uniformização, apagamento do nome) em alguma instituição de saúde ou de outro tipo?</li>
+      <li>Por que é importante distinguir entre a necessidade legítima de cuidado estruturado em casos graves e o risco de uma institucionalização total que ultrapassa essa necessidade?</li>
+      <li>Que práticas concretas uma instituição de saúde pode adotar para reduzir o risco de mortificação do eu, mesmo em contextos de internação prolongada e necessária?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

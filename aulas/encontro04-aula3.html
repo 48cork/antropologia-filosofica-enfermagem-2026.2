@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quem manda numa enfermaria? — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:25%; /* encontro 4 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 2 · Encontro 4 · Aula 3</div>
+  <h1>Quem manda numa enfermaria? Autoridade médica, hierarquia e legitimidade</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Encerrar o Encontro 4 discutindo, de forma direta, como se constrói e se sustenta a hierarquia entre médico e equipe de enfermagem, usando os tipos de dominação de Weber para separar autoridade legítima de autoridade apenas naturalizada por hábito.
+  </div>
+
+  <p>Nas duas aulas anteriores, vimos como Weber distingue diferentes tipos de ação social e diferentes formas de dominação legítima. Fechamos o Encontro 4 aplicando essas ferramentas a uma pergunta muito concreta para quem vai atuar em enfermagem: quem manda, de fato, numa enfermaria — e por quê essa pessoa manda?</p>
+
+  <p>A resposta mais simples, e a mais comum no senso comum de muitas instituições de saúde, é: "o médico manda". Mas essa resposta, olhada com as ferramentas de Weber, esconde mais do que revela. Formalmente, a autoridade dentro de um serviço de saúde é organizada por regras racional-legais: leis de exercício profissional, protocolos institucionais, atribuições específicas de cada categoria profissional, definidas por conselhos de classe e por regulamentação do próprio sistema de saúde. Essas regras não colocam, de forma automática e universal, toda decisão nas mãos do médico — elas distribuem competências e responsabilidades específicas entre diferentes profissões, incluindo áreas em que a enfermagem tem autonomia e responsabilidade próprias, exigidas por lei.</p>
+
+  <p>O que frequentemente acontece, porém, é que uma hierarquia tradicional — construída ao longo de décadas de história da medicina como profissão socialmente prestigiada, majoritariamente masculina em sua origem, associada a uma imagem de autoridade quase inquestionável — continua pesando sobre o comportamento cotidiano da equipe, mesmo quando ultrapassa o que as regras formais realmente autorizam. É esse descompasso, já mencionado na aula anterior, que explica por que uma técnica ou um enfermeiro podem hesitar em tomar uma decisão dentro de sua própria competência legal, buscando uma validação médica que a norma formal não exige. A autoridade médica, nesses casos, não está sendo exercida apenas pela via racional-legal — está sendo reforçada por um componente de dominação tradicional que nem sempre corresponde ao desenho institucional atual.</p>
+
+  <p>Reconhecer essa distinção não é um exercício apenas teórico — tem consequências diretas para a qualidade e a segurança do cuidado. Quando a hierarquia tradicional silencia a equipe de enfermagem diante de um erro potencial de prescrição, por exemplo, o risco não recai sobre uma autoridade abstrata, recai sobre o paciente. É por isso que muitas iniciativas contemporâneas de segurança do paciente, em diferentes países, investem justamente em criar protocolos formais (racional-legais) que autorizam e até exigem que qualquer membro da equipe questione uma decisão que pareça arriscada, independentemente da hierarquia tradicional — um esforço direto para que a autoridade formal, desenhada para proteger o paciente, prevaleça sobre o peso do costume.</p>
+
+  <p>Vale terminar o Encontro 4 com uma reflexão que conecta Weber de volta a Marx, estudado no encontro anterior: assim como o trabalho pode alienar tanto quem cuida quanto quem é cuidado, a hierarquia mal fundamentada — sustentada mais por tradição do que por competência formalmente definida — pode silenciar vozes que teriam algo importante a dizer sobre o cuidado de um paciente. Entender os tipos de dominação de Weber não serve para abolir toda hierarquia (alguma organização de responsabilidades é necessária em qualquer equipe complexa), mas para distinguir a hierarquia que protege e organiza o cuidado da hierarquia que apenas reproduz um costume que já deveria ter sido superado.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Numa equipe de enfermagem, uma profissional percebe um possível erro na dosagem de um medicamento prescrito por um médico bastante experiente e respeitado no hospital. Ela sabe, formalmente, que tem competência e até dever legal de comunicar sua preocupação. Ainda assim, hesita por vários minutos, com medo de "desrespeitar" o médico diante da equipe.</p>
+    <p>Quando finalmente comunica a dúvida, de forma respeitosa e fundamentada, o médico reconhece o possível equívoco e corrige a prescrição. O episódio termina bem, mas revela com clareza o custo do descompasso entre autoridade formal (que já autorizava e recomendava que ela falasse) e autoridade tradicional (que quase a impediu de fazê-lo). Instituições que treinam explicitamente a equipe para superar essa hesitação — reforçando a legitimidade racional-legal do questionamento técnico — tendem a ter menos episódios de erro não comunicado a tempo.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Você já hesitou, ou viu alguém hesitar, em questionar uma decisão dentro de uma hierarquia de saúde, mesmo tendo competência formal para isso? O que motivou a hesitação?</li>
+      <li>De que forma protocolos institucionais claros podem ajudar a substituir uma autoridade baseada em tradição por uma autoridade baseada em competência e segurança do paciente?</li>
+      <li>Pensando no seu futuro exercício profissional, que estratégias pessoais você pode desenvolver para exercer sua autonomia formal sem ser paralisado por uma hierarquia apenas tradicional?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

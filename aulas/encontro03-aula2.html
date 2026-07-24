@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O trabalho em saúde também aliena? — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:18.75%; /* encontro 3 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 2 · Encontro 3 · Aula 2</div>
+  <h1>O trabalho em saúde também aliena? Rotina, plantão e exaustão profissional</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Aplicar o conceito marxista de trabalho alienado à realidade concreta da enfermagem, identificando em que condições o trabalho de cuidado — em tese o oposto do trabalho impessoal de fábrica — pode, ainda assim, produzir estranhamento e exaustão.
+  </div>
+
+  <p>Na aula anterior, vimos os quatro sentidos em que Marx descreve o trabalho alienado: estranhamento do produto, do processo, da própria capacidade criativa e dos outros seres humanos. Terminamos com uma pergunta em aberto: será que o trabalho em saúde, que parece ser o oposto do trabalho de linha de montagem, também pode ser atravessado por esse tipo de estranhamento? A resposta, apoiada em décadas de estudos sobre esgotamento profissional em saúde, é sim — mas de um jeito específico, que vale a pena detalhar com cuidado, sem simplificações.</p>
+
+  <p>Comecemos pelo primeiro tipo de estranhamento que Marx descreve: em relação ao produto do trabalho. No cuidado em saúde, o "produto" não é um objeto, é o bem-estar de outra pessoa — algo que, em condições ideais, o profissional acompanha, vê evoluir, sente como fruto do próprio esforço. Mas em serviços de saúde sobrecarregados, com alta rotatividade de pacientes, plantões curtos e passagem constante de responsabilidade entre equipes, esse acompanhamento se fragmenta. O profissional atende, medica, cuida — e muitas vezes nunca sabe o desfecho daquele paciente, nunca vê o resultado do próprio esforço. O "produto" do cuidado se torna, paradoxalmente, algo que escapa das mãos de quem cuidou, de forma parecida (embora não idêntica) ao operário que nunca vê o produto final montado.</p>
+
+  <p>O segundo tipo — estranhamento do processo — aparece de forma bastante direta em ambientes de saúde regidos por metas de produtividade, tempo médio de consulta cronometrado, número mínimo de procedimentos por turno. Quando o ritmo do cuidado é ditado por uma lógica externa de eficiência, e não pelo tempo que aquele paciente específico realmente precisa, o profissional pode sentir exatamente o que Marx descrevia: a sensação de que o próprio trabalho não lhe pertence, que ele está apenas executando, sob pressão de tempo, uma tarefa cujo ritmo não decide.</p>
+
+  <p>O terceiro tipo — estranhamento da própria capacidade humana e criativa — tem uma expressão bem documentada na literatura sobre saúde do trabalhador em enfermagem: o esgotamento profissional, frequentemente descrito com o termo síndrome de burnout. Esse esgotamento não nasce apenas do volume de trabalho físico, mas também da sensação, acumulada ao longo do tempo, de que o cuidado deixou de ser uma expressão de escolha e vocação e se tornou puro cumprimento de tarefa, sem espaço para o vínculo humano que originalmente atraiu a pessoa para a profissão. É o desgaste não apenas do corpo que trabalha, mas do sentido que aquele trabalho deveria carregar.</p>
+
+  <p>O quarto tipo — estranhamento em relação aos outros — talvez seja o mais delicado de reconhecer em saúde, justamente porque a profissão se define, em tese, pelo vínculo humano. Mas esse vínculo pode se esvaziar quando a sobrecarga de trabalho transforma cada paciente em mais um item numa lista a ser cumprida, e cada colega de equipe em apenas uma peça funcional da engrenagem do plantão, sem tempo ou espaço para reconhecimento mútuo. É importante ser preciso aqui: isso não é uma falha moral do profissional, é um efeito estrutural das condições concretas em que o trabalho acontece — exatamente o tipo de análise que Marx propunha: olhar para a estrutura social do trabalho, não apenas para o caráter individual de quem trabalha.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Uma enfermeira com dez anos de experiência relata, numa roda de conversa com colegas, que já não sente mais o mesmo entusiasmo dos primeiros anos de profissão. Ela descreve plantões de doze horas em que atende dezenas de pacientes, sem tempo para conversar além do estritamente necessário, seguindo protocolos rígidos de tempo por atendimento, sem acompanhar o desfecho de quase nenhum caso depois da alta.</p>
+    <p>Ela não perdeu a vocação para cuidar — o que mudou foram as condições concretas em que o cuidado acontece. Usando as categorias de Marx, é possível nomear com precisão o que ela está descrevendo: estranhamento do produto (não vê o resultado do próprio cuidado), do processo (o ritmo é definido por metas de atendimento, não por ela), da própria capacidade de vínculo (o tempo não permite mais que o cuidado seja também relação humana), e dos colegas (a correria não deixa espaço para reconhecimento mútuo entre a equipe).</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Você já sentiu, num estágio ou trabalho, algum dos quatro tipos de estranhamento descritos por Marx? Qual deles foi mais forte, e por quê?</li>
+      <li>Por que é importante, segundo a leitura marxista, entender o esgotamento profissional como um problema estrutural das condições de trabalho, e não apenas como uma fragilidade pessoal de quem o sente?</li>
+      <li>Que mudanças concretas na organização de um serviço de saúde poderiam reduzir o estranhamento do processo e do produto do trabalho de cuidado, sem comprometer a qualidade do atendimento?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

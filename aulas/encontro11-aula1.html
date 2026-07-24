@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Determinantes sociais da saúde — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:68.75%; /* encontro 11 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 5 · Encontro 11 · Aula 1</div>
+  <h1>Determinantes sociais da saúde: o que a Comissão Nacional revelou sobre o Brasil</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Conhecer o conceito de determinantes sociais da saúde e o trabalho da Comissão Nacional sobre Determinantes Sociais da Saúde (CNDSS), pioneira no mundo, que sistematizou como fatores sociais explicam a distribuição desigual de doença e saúde no Brasil.
+  </div>
+
+  <p>Encerramos o Encontro 10 com o conceito de racialização do corpo e racismo estrutural. Hoje ampliamos essa análise para um conceito mais amplo, que engloba raça mas vai além dela: os determinantes sociais da saúde — o conjunto de condições em que as pessoas nascem, crescem, vivem, trabalham e envelhecem, e que moldam, de forma mensurável e sistemática, sua saúde ao longo da vida. Esse conceito ganhou reconhecimento internacional a partir de trabalhos da Organização Mundial da Saúde, mas o Brasil teve um papel pioneiro em sua sistematização nacional: em 2006, foi criada a Comissão Nacional sobre Determinantes Sociais da Saúde (CNDSS) — a primeira comissão nacional do gênero constituída no mundo —, cujo relatório final, <em>As Causas Sociais das Iniquidades em Saúde no Brasil</em>, foi publicado pela Editora Fiocruz em 2008.</p>
+
+  <p>A ideia central por trás do conceito de determinantes sociais da saúde é relativamente simples de enunciar, mas profunda em suas implicações: a saúde de uma pessoa não depende apenas do acesso a serviços médicos ou de escolhas individuais de estilo de vida — ela depende, em grande medida, de condições sociais que precedem e ultrapassam qualquer decisão individual, como renda, escolaridade, condições de moradia, saneamento básico, segurança alimentar, condições de trabalho, e acesso a espaços de lazer e convivência social. A CNDSS organizou esses fatores numa estrutura hierárquica: determinantes estruturais (o contexto socioeconômico e político mais amplo, incluindo desigualdade de renda e políticas públicas), e determinantes intermediários (as condições concretas de vida que resultam desse contexto estrutural — condições de moradia, ambiente de trabalho, acesso a alimentação adequada), que juntos produzem os desfechos de saúde observáveis na população.</p>
+
+  <p>Esse modelo retoma, de forma sistematizada e com base em dados concretos, exatamente o raciocínio que Durkheim já propunha no Encontro 5: procurar sempre a explicação social antes de se contentar com a explicação puramente individual para um fenômeno de saúde. A grande contribuição da CNDSS foi transformar esse raciocínio geral em um modelo estruturado, capaz de orientar políticas públicas concretas de saúde no Brasil, e não apenas de servir como reflexão teórica abstrata.</p>
+
+  <p>Um dos pontos mais importantes do relatório da CNDSS é a ideia de iniquidade em saúde, distinta de simples desigualdade. Nem toda desigualdade de saúde é uma iniquidade: algumas diferenças de saúde entre pessoas são inevitáveis (uma pessoa mais idosa naturalmente tem mais problemas de saúde do que uma pessoa jovem, por exemplo). Iniquidade, no vocabulário da CNDSS, se refere especificamente às diferenças de saúde que são evitáveis, injustas e sistematicamente associadas a desvantagem social — ou seja, diferenças que não deveriam existir se as condições sociais fossem mais justas, e que se concentram, de forma consistente, em grupos já socialmente desfavorecidos. Essa distinção é importante porque orienta a ação: o objetivo das políticas de saúde não é eliminar toda e qualquer diferença de saúde entre pessoas (o que seria impossível), mas eliminar especificamente as iniquidades — as diferenças evitáveis e injustas.</p>
+
+  <p>Para quem se forma em enfermagem, o conceito de determinantes sociais da saúde tem uma implicação prática direta e importante: ele desloca parte do foco do cuidado individual (o paciente à frente, num momento específico) para uma compreensão mais ampla das condições sociais que trouxeram aquele paciente até ali, e que vão continuar moldando sua saúde depois que ele sair da consulta ou da internação. Isso não diminui a importância do cuidado individual imediato — mas amplia a lente com que esse cuidado é interpretado, preparando o terreno para a próxima aula, que vai olhar mais de perto para o papel específico da classe social nesse processo.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um agente comunitário de saúde percebe que, numa mesma rua de um bairro periférico, várias crianças apresentam quadros recorrentes de doenças respiratórias. Um olhar apressado poderia tratar cada caso isoladamente, como uma sequência de coincidências clínicas individuais. Aplicando o modelo de determinantes sociais da CNDSS, o agente investiga as condições estruturais e intermediárias daquela rua: encontra problemas de saneamento básico, proximidade com uma via de tráfego intenso e poluído, e moradias com ventilação inadequada — fatores sociais concretos que ajudam a explicar o padrão de adoecimento repetido, muito além de qualquer explicação puramente biológica individual.</p>
+    <p>Essa investigação não substitui o cuidado clínico individual de cada criança, mas abre a possibilidade de uma intervenção coletiva — pressão por melhorias de saneamento, orientação específica à comunidade — que o olhar caso a caso, sozinho, jamais alcançaria.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Qual é a diferença entre desigualdade de saúde e iniquidade de saúde, segundo o conceito apresentado pela CNDSS? Por que essa distinção importa para orientar políticas públicas?</li>
+      <li>Você já observou, num estágio, bairro ou comunidade que conhece, um padrão de adoecimento que parece mais bem explicado por determinantes sociais do que por fatores puramente individuais? Descreva.</li>
+      <li>Imagine que você identifica, no atendimento de um paciente, um determinante social relevante (moradia precária, insegurança alimentar, jornada de trabalho exaustiva) que provavelmente contribui para o quadro de saúde dele. O que você faria com essa informação, na prática, dentro dos limites do seu papel profissional?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

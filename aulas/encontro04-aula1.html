@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weber: ação social e o sentido que damos ao que fazemos — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:25%; /* encontro 4 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 2 · Encontro 4 · Aula 1</div>
+  <h1>Weber: ação social e o sentido que damos ao que fazemos</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Compreender o conceito de ação social em Max Weber e seus quatro tipos (racional com relação a fins, racional com relação a valores, afetiva e tradicional), reconhecendo por que entender o sentido que uma pessoa dá ao que faz é essencial para o cuidado.
+  </div>
+
+  <p>Depois de estudar Marx e a forma como o trabalho pode estranhar o corpo, chegamos a outro pilar da sociologia clássica: Max Weber (1864-1920). Se Marx olhava principalmente para as estruturas econômicas que condicionam a vida social, Weber propõe um ponto de partida diferente, ainda que complementar: para entender a vida social, é preciso entender o sentido que as próprias pessoas dão às suas ações. Essa mudança de foco — da estrutura para o sentido subjetivo da ação — é o núcleo do que Weber chamou de sociologia compreensiva, desenvolvida principalmente em sua obra <em>Economia e Sociedade</em>.</p>
+
+  <p>Para Weber, nem todo comportamento humano é uma ação social. Se uma pessoa espirra porque entrou poeira em seu nariz, isso é um reflexo, não uma ação social — não há sentido subjetivo orientado para o comportamento de outras pessoas. Mas se essa mesma pessoa cobre a boca ao espirrar porque está numa sala cheia de gente, isso já é ação social: ela orienta seu comportamento levando em conta a presença e a reação esperada dos outros. A definição de Weber é precisa: ação social é todo comportamento humano ao qual o agente vincula um sentido subjetivo, e que leva em conta o comportamento de outras pessoas, orientando-se por ele.</p>
+
+  <p>Weber identifica quatro tipos principais de ação social, que raramente aparecem puros na vida real, mas que ajudam a organizar a análise. O primeiro é a <strong>ação racional com relação a fins</strong>: a pessoa calcula, de forma fria e estratégica, os melhores meios para alcançar um objetivo determinado — como um gestor que escolhe um protocolo hospitalar pensando exclusivamente em reduzir custos. O segundo é a <strong>ação racional com relação a valores</strong>: a pessoa age de acordo com uma convicção ética, religiosa ou política, independentemente do resultado prático — como um profissional que segue rigorosamente um princípio de sigilo médico mesmo quando isso lhe traz complicações. O terceiro é a <strong>ação afetiva</strong>: motivada por emoções e sentimentos do momento, como o gesto espontâneo de consolar alguém em choque. O quarto é a <strong>ação tradicional</strong>: feita porque "sempre foi assim", por hábito arraigado, sem reflexão consciente sobre os motivos — como seguir um ritual de trabalho aprendido e nunca questionado.</p>
+
+  <p>Um ponto central da sociologia de Weber, que se conecta diretamente ao trabalho em saúde, é que compreender uma ação exige perguntar pelo sentido que ela tem para quem a pratica — não apenas classificá-la de fora, a partir do que parece "razoável" ou "correto" segundo os próprios critérios do observador. Isso é especialmente relevante quando se trabalha com pessoas de contextos sociais, religiosos ou culturais diferentes: um comportamento de saúde que pode parecer, à primeira vista, irracional ou incompreensível, frequentemente faz muito sentido quando se entende o tipo de ação que está por trás dele — se é tradicional, valorativa, afetiva ou calculada, e por quê.</p>
+
+  <p>Essa distinção entre os quatro tipos de ação social prepara diretamente a próxima aula deste encontro, na qual vamos ver como Weber usou uma lógica parecida para entender um tema ainda mais concreto para quem vai trabalhar em ambientes hierarquizados como um hospital: os tipos de dominação, ou seja, as diferentes formas pelas quais uma autoridade se torna legítima aos olhos de quem obedece. Antes de chegar lá, vale reter a lição central desta aula: entender uma pessoa — seja um paciente, um familiar, um colega de equipe — exige sempre perguntar não apenas o que ela faz, mas que sentido aquilo tem para ela, segundo sua própria lógica.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um enfermeiro estranha que um paciente idoso, hipertenso, insista em completar um chá específico antes de tomar a medicação prescrita, mesmo sabendo que isso atrasa em alguns minutos o horário do remédio. Numa leitura apressada, isso poderia parecer simples teimosia ou desinformação.</p>
+    <p>Ao conversar com o paciente, o enfermeiro descobre que aquele chá é um ritual herdado da mãe, repetido todos os dias há décadas, associado a uma sensação de cuidado consigo mesmo que antecede qualquer tratamento médico. Usando os tipos de Weber, esse comportamento é principalmente uma ação tradicional, talvez com um componente afetivo — não uma recusa racional ao tratamento. Reconhecer isso permite ao enfermeiro negociar o horário do chá dentro da rotina de medicação, em vez de tratar o hábito como um obstáculo a ser simplesmente eliminado.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Pense num comportamento de saúde que você já considerou "irracional" à primeira vista. Reclassificando-o pelos quatro tipos de Weber, o que muda na sua interpretação?</li>
+      <li>Por que pode ser um erro julgar a ação de um paciente apenas pelo critério da racionalidade calculada (ação racional com relação a fins), ignorando os outros três tipos?</li>
+      <li>Dê um exemplo de ação sua, na vida cotidiana ou num estágio, que seja principalmente tradicional (feita por hábito, sem reflexão) e reflita sobre o que aconteceria se você parasse para questioná-la.</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

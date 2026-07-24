@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antropologia Filosófica — Enfermagem 2026.2</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  a{color:inherit;}
+
+  .hero{
+    padding:96px 24px 60px;
+    text-align:center;
+    background:radial-gradient(ellipse 80% 60% at 50% -10%, rgba(201,162,39,0.08) 0%, transparent 70%),
+                linear-gradient(180deg, var(--surface) 0%, var(--bg) 100%);
+    border-bottom:1px solid var(--rule);
+  }
+  .hero-badge{
+    display:inline-block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    border:1px solid var(--rule);
+    border-radius:6px;
+    padding:6px 18px;
+    margin-bottom:26px;
+  }
+  .hero h1{
+    font-family:"Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:clamp(2.3rem, 6vw, 3.4rem);
+    line-height:1.15;
+    max-width:680px;
+    margin:0 auto 16px;
+    color:var(--ink);
+  }
+  .hero h1 em{
+    font-style:normal;
+    color:var(--gold);
+  }
+  .hero-sub{
+    font-family:"Inter", system-ui, sans-serif;
+    color:var(--ink-muted);
+    font-size:1.05rem;
+    max-width:560px;
+    margin:0 auto 32px;
+  }
+  .meta-row{display:flex; flex-wrap:wrap; justify-content:center; gap:10px;}
+  .meta-pill{
+    font-family:"Inter", system-ui, sans-serif;
+    background:var(--surface);
+    border:1px solid var(--rule);
+    border-radius:6px;
+    padding:6px 16px;
+    font-size:13px;
+    color:var(--ink-muted);
+  }
+
+  .wrapper{max-width:900px; margin:0 auto; padding:64px 24px 100px;}
+  section{margin-bottom:64px;}
+
+  .section-head{
+    display:flex;
+    align-items:baseline;
+    gap:14px;
+    margin-bottom:26px;
+    padding-bottom:16px;
+    border-bottom:1px solid var(--rule);
+  }
+  .section-num{
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:0.1em;
+    color:var(--gold);
+  }
+  h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.5rem;
+    font-weight:600;
+    color:var(--ink);
+    margin:0;
+  }
+
+  .nav-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:18px;
+  }
+  .nav-card{
+    display:block;
+    text-decoration:none;
+    background:var(--surface);
+    border:1px solid var(--rule);
+    border-radius:12px;
+    padding:26px 24px;
+    transition:border-color .15s, transform .15s;
+  }
+  .nav-card:hover{transform:translateY(-2px);}
+  .nav-card.gold{border-left:3px solid var(--gold);}
+  .nav-card.teal{border-left:3px solid var(--teal);}
+  .nav-card h3{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.15rem;
+    font-weight:600;
+    margin:0 0 10px;
+    color:var(--ink);
+  }
+  .nav-card p{
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.9rem;
+    color:var(--ink-muted);
+    margin:0 0 16px;
+    line-height:1.55;
+  }
+  .nav-card .cta{
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11.5px;
+    font-weight:700;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+  }
+  .nav-card.gold .cta{color:var(--gold);}
+  .nav-card.teal .cta{color:var(--teal);}
+
+  p{margin:0 0 20px; font-size:1.05rem;}
+
+  .bloco-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:12px;
+  }
+  .bloco-card{
+    background:var(--surface-2);
+    border-left:3px solid var(--gold);
+    border-radius:2px;
+    padding:14px 16px;
+  }
+  .bloco-card .n{
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:10px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:4px;
+  }
+  .bloco-card .t{
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.86rem;
+    color:var(--ink);
+    line-height:1.4;
+  }
+
+  .closing{
+    text-align:center;
+    padding:40px 32px;
+    background:var(--surface);
+    border-radius:12px;
+    border-top:3px solid var(--gold);
+  }
+  .closing p{
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.85rem;
+    color:var(--ink-muted);
+    margin:0;
+  }
+
+  @media (max-width: 720px){
+    .nav-grid, .bloco-grid{grid-template-columns:1fr;}
+    .hero{padding:64px 18px 48px;}
+    .wrapper{padding:48px 18px 80px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-badge">Curso de Enfermagem · UFCG · 2026.2</div>
+  <h1>Antropologia <em>Filosófica</em></h1>
+  <p class="hero-sub">O que é o humano? Este curso busca a resposta principalmente na sociologia — no modo como a sociedade, não só a razão individual, molda quem somos e como cuidamos uns dos outros.</p>
+  <div class="meta-row">
+    <span class="meta-pill">16 encontros</span>
+    <span class="meta-pill">48 aulas</span>
+    <span class="meta-pill">9 blocos temáticos</span>
+    <span class="meta-pill">Projeto de prática</span>
+  </div>
+</div>
+
+<div class="wrapper">
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2>Acesso rápido</h2>
+    </div>
+    <div class="nav-grid">
+      <a class="nav-card gold" href="apresentacao.html">
+        <h3>Apresentação do Curso</h3>
+        <p>Comece por aqui: por que este curso é sociológico, o arco dos 16 encontros e como funciona o projeto de prática.</p>
+        <span class="cta">Começar por aqui →</span>
+      </a>
+      <a class="nav-card gold" href="aulas/index.html">
+        <h3>Índice de Aulas</h3>
+        <p>As 48 aulas completas, organizadas pelos 16 encontros e 9 blocos temáticos do curso.</p>
+        <span class="cta">Ver todas as aulas →</span>
+      </a>
+      <a class="nav-card teal" href="manual-boas-praticas.html">
+        <h3>Manual de Boas Práticas</h3>
+        <p>Frequência, conduta em sala e as regras éticas para a observação e a entrevista do seu projeto de prática.</p>
+        <span class="cta">Ler o manual →</span>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2>Como o curso está organizado</h2>
+    </div>
+    <p>Depois de uma abertura filosófica breve, o curso se apoia nos clássicos da sociologia, na bioética, e em pesquisa de campo real conduzida pelo próprio professor — incluindo um estudo com comunidades quilombolas e uma investigação sobre institucionalização psiquiátrica — antes de fechar com uma síntese que reconecta tudo à pergunta inicial: o que é o humano?</p>
+    <div class="bloco-grid">
+      <div class="bloco-card"><div class="n">Bloco 1 · Enc. 1-2</div><div class="t">Fundamentos</div></div>
+      <div class="bloco-card"><div class="n">Bloco 2 · Enc. 3-6</div><div class="t">Clássicos da sociologia</div></div>
+      <div class="bloco-card"><div class="n">Bloco 3 · Enc. 7-8</div><div class="t">Bioética</div></div>
+      <div class="bloco-card"><div class="n">Bloco 4 · Enc. 9</div><div class="t">Foucault</div></div>
+      <div class="bloco-card"><div class="n">Bloco 5 · Enc. 10-11</div><div class="t">Corpo, raça e estrutura social</div></div>
+      <div class="bloco-card"><div class="n">Bloco 6 · Enc. 12</div><div class="t">Pesquisa quilombola</div></div>
+      <div class="bloco-card"><div class="n">Bloco 7 · Enc. 13-14</div><div class="t">Institucionalização e crise psíquica</div></div>
+      <div class="bloco-card"><div class="n">Bloco 8 · Enc. 15</div><div class="t">Direito à saúde</div></div>
+      <div class="bloco-card"><div class="n">Bloco 9 · Enc. 16</div><div class="t">Síntese</div></div>
+    </div>
+  </section>
+
+  <div class="closing">
+    <p>Antropologia Filosófica 2026.2 · Curso de Enfermagem</p>
+  </div>
+
+</div>
+</body>
+</html>

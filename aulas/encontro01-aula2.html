@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A guinada sociológica — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:6.25%; /* encontro 1 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 1 · Encontro 1 · Aula 2</div>
+  <h1>A guinada sociológica: por que o "humano" também é produto da sociedade, não só da razão</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Compreender por que este curso desloca o eixo da pergunta "o que é o humano?" da razão individual, tal como valorizada pela filosofia clássica, para a formação social do indivíduo — preparando o terreno conceitual para os autores sociológicos que virão a seguir.
+  </div>
+
+  <p>Na aula anterior, vimos que Kant colocava a razão individual no centro do que faz de nós humanos: a capacidade de escolher por princípios, não apenas por instinto. É uma ideia forte, e não está errada — mas está incompleta. Ela deixa de lado uma pergunta igualmente importante: de onde vêm os princípios pelos quais escolhemos? Ninguém nasce já sabendo o que é certo, o que é vergonhoso, o que é uma vida "digna", o que é "cuidar bem" de alguém. Tudo isso é aprendido, e aprendido dentro de uma sociedade específica, numa época específica, numa posição social específica. É esse deslocamento — da razão isolada para a formação social do indivíduo — que a sociologia, como campo de conhecimento, coloca no centro de sua investigação sobre o humano.</p>
+
+  <p>Essa guinada não é um capricho acadêmico recente; ela nasce no final do século XIX, quando pensadores como Marx, Weber e Durkheim — que vamos estudar em detalhe nas próximas semanas — perceberam algo que mudaria para sempre a forma de entender o ser humano: que grande parte do que sentimos como "natural" em nós mesmos é, na verdade, produzido socialmente. Não é a mesma coisa dizer "sinto vergonha porque sou assim" e "sinto vergonha porque cresci numa sociedade que me ensinou, com prêmios e punições, exatamente quando e por que sentir vergonha". A segunda frase não nega que a vergonha é real e sentida individualmente — ela só reconhece que a régua que mede o que deve gerar vergonha não foi inventada por cada pessoa sozinha.</p>
+
+  <p>Um jeito simples de sentir essa guinada na prática é pensar em algo que parece completamente pessoal e ainda assim varia enormemente de sociedade para sociedade: a relação com o próprio corpo doente. Em algumas culturas, expressar dor abertamente, com gritos e choro, é visto como natural e até esperado. Em outras, o mesmo comportamento é lido como fraqueza ou falta de controle. A dor física, o estímulo nervoso, pode até ser semelhante — mas a forma de vivê-la, de expressá-la, de buscar ou não ajuda, é profundamente social. Se o humano fosse só razão individual, esperaríamos reações parecidas em qualquer lugar do planeta. Não é isso que a observação mostra.</p>
+
+  <p>Essa guinada também muda o que entendemos por "sociedade". Não se trata de um pano de fundo neutro em que os indivíduos agem livremente, como um palco vazio. A sociedade, para os autores que vamos estudar, tem peso, tem força, tem capacidade de moldar corpos, desejos e certezas antes mesmo de o indivíduo perceber que está sendo moldado. Isso pode soar desconfortável — como se estivéssemos dizendo que a liberdade individual é uma ilusão. Não é essa a conclusão. É antes um convite a ser mais preciso: a liberdade existe, mas ela opera dentro de limites, possibilidades e categorias que a sociedade oferece — e nem sempre com igualdade entre as pessoas. Uma pessoa nascida em determinada classe social, gênero ou território tem à disposição um leque de escolhas possíveis diferente de outra pessoa nascida em outro contexto, mesmo que ambas sejam, em tese, igualmente racionais e livres.</p>
+
+  <p>Para o campo da saúde, essa guinada sociológica não é um detalhe teórico distante — ela muda a pergunta que se faz diante de cada paciente. Em vez de perguntar apenas "o que essa pessoa, individualmente, decidiu ou sente", passamos também a perguntar "que forças sociais moldaram o que essa pessoa considera possível sentir, dizer ou pedir". Um paciente que não questiona uma prescrição, uma família que hesita em buscar atendimento, um profissional que reproduz automaticamente uma hierarquia rígida — nenhum desses comportamentos nasce do nada. Todos carregam, dentro de si, uma história social que os precede. Entender essa história é parte do trabalho de cuidar bem, e é exatamente o que os próximos encontros deste curso vão nos ensinar a enxergar com mais precisão, autor por autor.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um enfermeiro recém-contratado numa unidade básica de saúde percebe que, entre os pacientes de uma comunidade rural que ele atende, é raro alguém procurar atendimento logo nos primeiros sintomas de uma doença. Muitos só chegam quando o quadro já está avançado. À primeira vista, ele interpreta isso como "descuido" ou "falta de informação" — uma escolha individual mal tomada.</p>
+    <p>Com o tempo, e conversando com a equipe local, ele percebe outra camada: a distância até a unidade, a dificuldade de deixar o trabalho no meio do dia, o histórico de atendimentos anteriores mal explicados, e uma desconfiança acumulada em relação ao sistema de saúde formam, juntos, um padrão social muito maior do que qualquer escolha individual isolada. O comportamento que parecia "falha pessoal" era, na verdade, produto de uma estrutura social específica — exatamente o tipo de leitura que a guinada sociológica torna possível.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Cite um comportamento de saúde (procurar ou evitar atendimento, seguir ou não um tratamento) que você já rotulou como "escolha individual" e que, olhando de novo, pode ter uma explicação social mais profunda.</li>
+      <li>Por que pode ser perigoso, no cuidado em saúde, explicar o comportamento de um paciente apenas pela razão individual, ignorando o contexto social em que ele vive?</li>
+      <li>A guinada sociológica não nega a liberdade individual, mas mostra que ela opera dentro de limites sociais desiguais. Como essa ideia pode mudar o modo como você vai conduzir uma anamnese ou uma escuta clínica?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

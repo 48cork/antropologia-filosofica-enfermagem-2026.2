@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O corpo como território — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:62.5%; /* encontro 10 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 5 · Encontro 10 · Aula 1</div>
+  <h1>O corpo como território: introdução à racialização do corpo</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Compreender o conceito de racialização do corpo — a forma como características físicas são socialmente transformadas em marcadores de raça, com consequências reais de tratamento desigual — como base para o estudo dos determinantes sociais da saúde nos próximos encontros.
+  </div>
+
+  <p>Depois de estudar, com Foucault, como o corpo pode ser objeto de controle institucional através da medicina e do hospital, o curso avança agora para um tema que atravessa, de forma ainda mais direta, a experiência concreta de muitos pacientes no sistema de saúde: a racialização do corpo. Este Bloco 5 retoma diretamente as ferramentas construídas ao longo de todo o curso — fato social de Durkheim, capital incorporado de Bourdieu, olhar clínico de Foucault — e as aplica a uma das formas mais persistentes e mais estudadas de desigualdade social: a desigualdade racial.</p>
+
+  <p>É importante começar com uma distinção conceitual que a antropologia e a sociologia contemporâneas consideram consolidada: raça não é uma categoria biológica com fundamento científico sólido — a diversidade genética humana não se organiza em blocos discretos que correspondam às categorias raciais que usamos socialmente. Raça é, antes de tudo, uma construção social: um sistema de classificação que atribui significado social, hierarquia e valor desigual a determinadas características físicas (principalmente cor da pele, mas também traços faciais, textura de cabelo), com consequências reais e mensuráveis na vida das pessoas classificadas dessa forma — mesmo sem qualquer base biológica que justifique tal hierarquia.</p>
+
+  <p>É por isso que o conceito de racialização é mais preciso do que simplesmente falar em "raça" como se fosse um dado neutro. Racializar significa o processo social pelo qual um corpo passa a ser lido, categorizado e tratado de forma diferenciada por causa de características que a sociedade decidiu, historicamente, associar a determinada raça. O título desta aula usa a expressão "corpo como território" para descrever algo específico: assim como um território geográfico pode ser disputado, ocupado, controlado e delimitado por fronteiras que não são naturais, mas socialmente construídas e impostas, o corpo racializado também se torna um espaço sobre o qual a sociedade projeta fronteiras, expectativas e tratamentos diferenciados — fronteiras que não existem na biologia, mas que produzem efeitos concretos e duradouros sobre a vida de quem carrega aquele corpo.</p>
+
+  <p>Essa racialização opera, com frequência, de forma silenciosa e não deliberada, através de mecanismos muito parecidos com os que já estudamos ao longo do curso. Lembrando Bourdieu: assim como o habitus de classe se incorpora no corpo através de postura e comportamento, a racialização também opera através de expectativas incorporadas — tanto por quem observa (que pode, sem perceber, associar determinados corpos a determinados estereótipos) quanto, em certos casos, pela própria pessoa racializada, que aprende, ao longo da vida, a antecipar e reagir a esse tipo de tratamento diferenciado. Lembrando Durkheim: a racialização funciona como um fato social — exterior ao indivíduo, coercitivo (produz consequências reais mesmo sem imposição física direta) e geral (compartilhado por um grupo amplo de pessoas que reproduzem, mesmo sem intenção consciente, os mesmos padrões de tratamento diferenciado).</p>
+
+  <p>Para quem se forma em enfermagem, entender a racialização do corpo como processo social, e não como fato biológico, é o primeiro passo necessário antes de avançar, na próxima aula, para um tema ainda mais concreto: como esse processo social aparece, de forma mensurável, nos próprios dados de saúde — em taxas de mortalidade, de acesso a tratamento, de qualidade do atendimento recebido. Sem entender primeiro que a raça é uma construção social com efeitos reais, corre-se o risco de interpretar essas desigualdades de saúde como se fossem, elas mesmas, biológicas — um erro que, como veremos, tem consequências graves e concretas na prática clínica.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Numa unidade de pronto atendimento, dois pacientes chegam relatando dor intensa, com sintomas clinicamente muito semelhantes. Um deles, de pele clara, é rapidamente medicado para dor e encaminhado para avaliação. O outro, de pele negra, tem sua queixa de dor questionada com mais insistência pela equipe, que demora mais tempo para administrar a mesma medicação, sem que nenhum critério clínico objetivo justifique essa diferença de conduta.</p>
+    <p>Esse tipo de situação — documentado e estudado em diferentes contextos de saúde ao redor do mundo — ilustra exatamente o que significa racialização do corpo na prática: não uma intenção deliberada e consciente de discriminar, na maioria dos casos, mas um padrão de tratamento diferenciado que se repete de forma sistemática, associado a expectativas incorporadas sobre diferentes corpos, com consequências reais sobre a qualidade e a rapidez do cuidado recebido.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Por que é importante entender raça como construção social, e não como categoria biológica, para poder analisar corretamente a desigualdade racial em saúde?</li>
+      <li>Você já observou, num estágio ou situação cotidiana, algum tratamento diferenciado que pudesse estar relacionado à racialização do corpo, mesmo sem intenção consciente de quem o praticou?</li>
+      <li>De que forma os conceitos de Durkheim (fato social) e Bourdieu (habitus incorporado), estudados anteriormente neste curso, ajudam a entender como a racialização opera de forma silenciosa, mesmo sem intenção deliberada de discriminar?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prática: natureza e cultura numa rotina de cuidado — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:12.5%; /* encontro 2 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 1 · Encontro 2 · Aula 3</div>
+  <h1>Prática: identificando o que é "natureza" e o que é "cultura" numa rotina de cuidado</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Exercitar, de forma prática, a separação analítica entre o componente biológico e o componente cultural de situações comuns do cuidado em saúde, encerrando o Bloco 1 antes de o curso migrar para os autores clássicos da sociologia.
+  </div>
+
+  <p>As duas aulas anteriores deste encontro estabeleceram uma ideia central: somos um híbrido biológico-cultural, e isso vale tanto para o corpo do paciente quanto para os critérios que o profissional de saúde usa para julgar o que é normal ou doente. Esta terceira aula tem um objetivo mais prático: treinar o olhar para separar, numa situação concreta de cuidado, o que vem do corpo biológico e o que vem da camada cultural que o envolve — não para eliminar uma das duas camadas, mas para lidar com cada uma da forma adequada.</p>
+
+  <p>Um exercício simples ajuda a entender por que essa separação analítica é útil, mesmo sabendo que na vida real as duas camadas vêm sempre juntas. Pegue qualquer momento de uma rotina de cuidado — a hora do banho de um paciente acamado, uma consulta de pré-natal, a explicação de uma dieta pós-cirúrgica — e faça duas perguntas separadas. Primeiro: o que aqui é exigência do corpo biológico, algo que valeria em qualquer lugar do mundo, independentemente da cultura (a ferida precisa ser limpa, o organismo precisa de determinados nutrientes, a circulação precisa ser estimulada)? Segundo: o que aqui é forma cultural específica de atender a essa exigência (o horário escolhido, quem participa do cuidado, o tipo de alimento considerado "apropriado" para um doente, o grau de privacidade esperado durante o banho)? Frequentemente, o profissional de saúde tende a tratar as duas coisas como se fossem uma só — como se a forma cultural específica que aprendeu na sua formação fosse a única forma "correta" de atender à exigência biológica real.</p>
+
+  <p>Esse exercício de separação tem uma utilidade prática imediata: evita que se confunda resistência a uma forma cultural específica de cuidado com resistência ao cuidado em si. Quando um paciente ou uma família recusa algo, vale sempre perguntar: essa recusa está rejeitando a necessidade biológica real (por exemplo, recusando toda e qualquer hidratação, o que seria um risco genuíno), ou está rejeitando apenas a forma específica, culturalmente marcada, como aquele cuidado está sendo oferecido (por exemplo, recusando um tipo específico de alimento, mas aceitando perfeitamente outro com valor nutricional equivalente)? A primeira situação exige atenção clínica e, possivelmente, negociação cuidadosa; a segunda quase sempre tem uma solução simples, que respeita a cultura sem comprometer a saúde.</p>
+
+  <p>Vale também aplicar esse exercício ao próprio profissional, não só ao paciente. Muitas rotinas de cuidado que parecem "puramente técnicas" e "iguais em qualquer lugar" carregam, na verdade, decisões culturais específicas da formação profissional recebida — o jeito de abordar o paciente, o grau de formalidade esperado, o que se considera "profissionalismo". Reconhecer isso não desvaloriza a formação técnica; apenas evita o erro de tratar a própria cultura profissional como se fosse a "natureza" do cuidado correto, e qualquer desvio dela como "erro" do paciente.</p>
+
+  <p>Esse encerramento do Bloco 1 prepara o terreno para o restante do curso de um jeito específico: a partir do próximo encontro, vamos deixar de falar em termos gerais de "natureza e cultura" e passar a estudar, autor por autor, como pensadores específicos da sociologia — Marx, Weber, Durkheim, Bourdieu — descreveram com muito mais detalhe as forças sociais concretas que produzem essa camada cultural que envolve o corpo biológico. A pergunta "o que é natureza, o que é cultura?" vai ganhar, a partir de agora, respostas mais específicas: cultura como trabalho e produção (Marx), como sentido atribuído à ação (Weber), como fato social coercitivo (Durkheim), como capital incorporado no próprio corpo (Bourdieu). O híbrido biológico-cultural que vimos hoje é o ponto de partida comum para todos esses caminhos.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um estudante de enfermagem, em estágio numa enfermaria pediátrica, observa que uma criança se recusa a comer a refeição hospitalar, mas come sem resistência quando a avó traz um prato preparado em casa, com os mesmos valores nutricionais recomendados pela nutricionista, apenas com tempero e apresentação diferentes.</p>
+    <p>Separando as camadas: a exigência biológica (nutrição adequada, calorias e nutrientes suficientes para a recuperação) está sendo plenamente atendida nos dois casos. O que muda é só a forma cultural (sabor familiar, vínculo afetivo com quem prepara a comida, aparência do prato). Reconhecer essa distinção evita que a equipe trate a recusa da criança como "capricho" ou "falta de colaboração", e abre espaço para uma solução simples — ajustar a forma cultural, mantendo a exigência biológica intacta.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Escolha uma rotina de cuidado que você já observou ou realizou. Separe o que nela é exigência biológica e o que é forma cultural específica de atendê-la.</li>
+      <li>Você já confundiu, na prática ou em uma situação hipotética, resistência à forma cultural de um cuidado com resistência ao cuidado em si? O que isso gerou?</li>
+      <li>De que forma a própria cultura da profissão de enfermagem (jalecos, tom de voz, protocolos de abordagem) pode ser reconhecida como cultura, e não como "a única forma natural" de cuidar?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

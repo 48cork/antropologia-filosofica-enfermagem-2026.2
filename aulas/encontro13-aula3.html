@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Por que isso ainda importa — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:81.25%; /* encontro 13 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 7 · Encontro 13 · Aula 3</div>
+  <h1>Por que isso ainda importa: institucionalização, poder e o risco de desumanização no cuidado</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Encerrar o Encontro 13 refletindo sobre por que o caso de Barbacena, apesar de distante no tempo, continua profundamente relevante para a formação e a prática de qualquer profissional de saúde hoje.
+  </div>
+
+  <p>Nas duas aulas anteriores, construímos o conceito de instituição total e conhecemos, através da investigação de Daniela Arbex, o caso do Hospital Colônia de Barbacena — um dos episódios mais graves de desumanização institucional na história da saúde brasileira. Esta última aula do encontro enfrenta diretamente uma pergunta que pode surgir naturalmente diante de um caso tão extremo e distante no tempo: por que isso ainda importa para quem está se formando em enfermagem hoje, décadas depois, num contexto de saúde mental completamente diferente?</p>
+
+  <p>A primeira razão é histórica e institucional: o movimento de reforma psiquiátrica brasileira, que ganhou força justamente a partir de denúncias como a de Barbacena e de outras instituições semelhantes ao longo do país, resultou em mudanças legais e organizacionais profundas — o fechamento progressivo de grandes hospitais psiquiátricos de longa permanência, a criação de serviços substitutivos de base comunitária, e uma legislação específica de proteção aos direitos das pessoas com transtorno mental. Conhecer o caso que motivou parte dessa transformação não é apenas exercício de memória histórica — é entender por que o modelo de cuidado em saúde mental que existe hoje foi desenhado como foi, e quais riscos concretos ele tenta prevenir. Sem esse conhecimento histórico, um profissional pode não compreender plenamente por que certas práticas antigas (como a internação prolongada e isolada, sem alternativa comunitária) foram tão fortemente questionadas e substituídas.</p>
+
+  <p>A segunda razão é conceitual, e conecta diretamente com o restante do curso: o risco de institucionalização desumanizadora não desapareceu simplesmente porque grandes manicômios como Barbacena foram fechados. Ele pode reaparecer, em escala menor e forma diferente, em qualquer ambiente de cuidado — hospitais gerais, casas de repouso, unidades de longa permanência para idosos, até mesmo em setores específicos de hospitais que atendem pacientes com quadros crônicos ou de difícil manejo. Sempre que um ambiente de cuidado combina isolamento social prolongado, perda de autonomia sobre decisões básicas da própria vida, e ausência de fiscalização externa efetiva, o risco de reproduzir, em menor grau, a mesma lógica que produziu a tragédia de Barbacena permanece presente. Reconhecer esse risco exige vigilância contínua, não apenas confiança de que "isso não aconteceria mais hoje".</p>
+
+  <p>A terceira razão é diretamente prática, e retoma um tema que atravessou todo este curso: o poder — discutido em Weber com os tipos de dominação, em Foucault com a biopolítica e o olhar clínico — não desaparece de um ambiente de cuidado só porque as intenções são boas. Toda relação de cuidado envolve, necessariamente, alguma assimetria de poder entre quem cuida e quem é cuidado, especialmente quando quem é cuidado está em situação de vulnerabilidade extrema, como na crise psíquica grave. O caso de Barbacena mostra, de forma extrema e trágica, o que acontece quando essa assimetria de poder deixa de ser questionada, fiscalizada e limitada por mecanismos externos de proteção. A lição prática que fica para qualquer profissional de saúde, em qualquer contexto, é que o poder inerente à posição de cuidador exige, permanentemente, autocrítica e abertura a questionamento — nunca confiança automática de que boas intenções, por si só, são suficientes para evitar abusos.</p>
+
+  <p>Encerramos o Encontro 13 com essa reflexão, preparando o terreno para o próximo encontro, que vai levar essa discussão sobre institucionalização psiquiátrica para uma comparação internacional contemporânea, a partir de pesquisa própria do professor deste curso sobre a hospitalização psiquiátrica em três países diferentes — Brasil, Irlanda e Inglaterra — entre 2019 e 2023. Essa comparação mostra que os desafios da crise psíquica e do risco de institucionalização inadequada continuam presentes, embora sob formas muito diferentes, em contextos de saúde bastante distintos entre si.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Numa unidade de cuidados prolongados para pacientes com demência avançada, uma equipe de enfermagem percebe, ao revisar sua própria rotina após estudar o caso de Barbacena em uma formação continuada, que alguns pacientes há muito tempo internados quase não recebem mais visitas, têm pouquíssimo contato com decisões sobre sua própria rotina diária, e são identificados pela equipe mais pelo número do leito do que pelo próprio nome.</p>
+    <p>Nenhum profissional daquela unidade tem qualquer intenção de reproduzir o que aconteceu em Barbacena — mas a equipe reconhece, nessa autoavaliação honesta, elementos concretos de mortificação do eu que se instalaram, gradualmente, sem que ninguém tivesse decidido deliberadamente que aquilo deveria acontecer. A partir dessa constatação, a equipe revisa práticas simples — retomar o uso do nome próprio, criar espaços mínimos de escolha na rotina diária — como forma concreta de reverter esse padrão antes que se agrave.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Por que conhecer a história de Barbacena ajuda a entender melhor o modelo de saúde mental comunitário que existe hoje no Brasil?</li>
+      <li>De que forma o risco de institucionalização desumanizadora pode reaparecer, em escala menor, em contextos de saúde muito diferentes de um antigo manicômio?</li>
+      <li>Pensando na sua futura prática profissional, que hábito concreto de autocrítica você pretende desenvolver para se manter atento ao poder que a posição de cuidador carrega?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

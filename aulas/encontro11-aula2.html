@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classe, estrutura social e adoecimento — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:68.75%; /* encontro 11 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 5 · Encontro 11 · Aula 2</div>
+  <h1>Classe, estrutura social e adoecimento: quem adoece mais e por quê</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Aprofundar o papel específico da classe social como determinante da saúde, retomando os conceitos de Marx e Bourdieu estudados no Bloco 2, e entender por que a posição na estrutura social influencia diretamente quem adoece mais e de que forma.
+  </div>
+
+  <p>Na aula anterior, apresentamos o modelo geral de determinantes sociais da saúde, sistematizado pela CNDSS. Hoje aprofundamos um determinante específico, que atravessa muitos dos outros: a classe social. Vale retomar aqui, de forma deliberada, dois conceitos que já estudamos no Bloco 2 deste curso — a alienação do trabalho em Marx, e o capital (econômico, cultural, social) em Bourdieu — porque ambos ajudam a explicar, com mais profundidade, por que a posição de classe influencia tão fortemente a saúde de uma pessoa.</p>
+
+  <p>A relação entre classe social e saúde opera por múltiplos caminhos que se reforçam mutuamente. O primeiro caminho é material e direto: pessoas de classes sociais mais baixas têm, em média, menor acesso a moradia adequada, saneamento básico, alimentação nutritiva e regular, e a serviços de saúde de qualidade — todos fatores que, isoladamente e combinados, aumentam o risco de adoecimento e reduzem a capacidade de recuperação. Esse é o caminho mais óbvio e mais estudado, e conecta diretamente com o conceito de determinantes sociais visto na aula anterior.</p>
+
+  <p>O segundo caminho é o que a literatura de saúde coletiva chama, às vezes, de "desgaste biológico" ligado às condições de trabalho e de vida — uma ideia que dialoga diretamente com a análise de Marx sobre o trabalho alienado, estudada no Encontro 3. Trabalhos mais precários, mais repetitivos, mais expostos a riscos físicos e químicos, com menos controle sobre o próprio ritmo e menos reconhecimento social, tendem a se concentrar entre trabalhadores de classes sociais mais baixas — e esse tipo de trabalho, como já vimos, desgasta não apenas psicologicamente, mas literalmente o corpo que o executa, ao longo dos anos. Somado a isso, o estresse crônico associado à insegurança econômica — a incerteza constante sobre conseguir pagar contas, manter o emprego, garantir o básico para a família — tem efeitos biológicos mensuráveis sobre o sistema imunológico e cardiovascular, documentados de forma consistente pela pesquisa em saúde.</p>
+
+  <p>O terceiro caminho, mais sutil, conecta diretamente com Bourdieu e o conceito de capital incorporado, estudado no Encontro 6. Classes sociais diferentes têm, historicamente, diferentes graus de capital cultural relacionado à navegação do sistema de saúde: saber como e quando buscar atendimento, como formular uma queixa de forma que seja levada a sério pela equipe, como questionar uma orientação que pareça inadequada, como acessar informações confiáveis sobre saúde. Esse tipo de capital, incorporado ao longo da vida através da educação formal e informal, não é distribuído igualmente entre classes sociais — e sua ausência pode significar, na prática, um atraso na busca por cuidado, ou um cuidado menos eficaz, mesmo quando o acesso formal ao serviço de saúde está disponível.</p>
+
+  <p>Um ponto importante para encerrar esta aula: classe social e raça, embora conceitualmente distintas, frequentemente se sobrepõem de forma significativa no Brasil, dado o histórico de desigualdade racial profundamente entrelaçado com a estrutura de classes do país — herança direta de um passado de escravidão e de políticas públicas historicamente desiguais no acesso a educação, propriedade e trabalho formal. Isso significa que, na prática concreta de um serviço de saúde, os efeitos da classe social e os efeitos da racialização do corpo, estudados no Encontro 10, frequentemente se combinam e se reforçam mutuamente, produzindo desvantagens acumuladas para pessoas que estão, ao mesmo tempo, em posição de classe mais baixa e racializadas de forma desfavorável.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Duas pacientes com sintomas iniciais parecidos de uma condição cardíaca buscam atendimento em momentos diferentes de evolução da doença. Uma delas, de classe média alta, com plano de saúde e histórico de acompanhamento médico regular, procura atendimento assim que percebe os primeiros sintomas, já com vocabulário e informação suficientes para descrever precisamente o que sente. A outra, trabalhadora informal, sem plano de saúde, adiou repetidamente a busca por atendimento por não poder faltar ao trabalho sem perder renda, e chega ao serviço de saúde com o quadro já mais avançado.</p>
+    <p>A diferença de desfecho entre as duas não reflete uma diferença biológica de gravidade da doença, mas o efeito acumulado de determinantes sociais de classe: acesso a informação, capacidade de afastamento do trabalho sem prejuízo financeiro, e familiaridade prévia com o sistema de saúde — exatamente os três caminhos discutidos nesta aula.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Dos três caminhos apresentados nesta aula (condições materiais, desgaste do trabalho, capital cultural de navegação do sistema de saúde), qual você acredita ser mais determinante para explicar a desigualdade de saúde por classe social? Por quê?</li>
+      <li>De que forma classe social e raça se sobrepõem no Brasil, e por que essa sobreposição é importante para entender a desigualdade em saúde de forma mais completa?</li>
+      <li>Que estratégias um serviço de saúde pode adotar para reduzir a barreira de capital cultural que dificulta, para pacientes de classes sociais mais baixas, a navegação eficaz pelo sistema de saúde?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foucault: biopolítica e o nascimento da medicina social — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:56.25%; /* encontro 9 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 4 · Encontro 9 · Aula 1</div>
+  <h1>Foucault: biopolítica e o nascimento da medicina social</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Conhecer a contribuição de Michel Foucault para pensar a medicina como instituição social de poder, e compreender a ideia de biopolítica como forma de descrever o interesse do Estado moderno em gerir a vida e a saúde das populações.
+  </div>
+
+  <p>Chegamos a um autor que funciona, neste curso, como uma ponte deliberada entre a filosofia dos primeiros encontros e a sociologia que ocupou o Bloco 2: Michel Foucault (1926-1984). Foucault não se encaixa perfeitamente em nenhuma das duas categorias: historiador da filosofia por formação, ele desenvolveu uma obra que atravessa filosofia, história e sociologia. Uma pergunta de fundo muito clara atravessa todo esse percurso: como o poder opera nas sociedades modernas, não apenas através da força bruta ou de leis explícitas, mas através de instituições, saberes e práticas cotidianas que moldam corpos e comportamentos de forma muito mais sutil e eficaz do que a repressão direta?</p>
+
+  <p>Em <em>O Nascimento da Clínica</em> (1963), Foucault investiga um momento histórico específico e decisivo: a virada, ocorrida principalmente entre o final do século XVIII e o início do século XIX, na forma como a medicina europeia passou a olhar para o corpo doente. Antes dessa virada, a medicina lidava com o paciente de forma relativamente individualizada, ouvindo seu relato, tratando a doença como uma experiência subjetiva a ser compreendida. A partir dessa virada, consolida-se um novo tipo de saber médico, baseado na observação sistemática, na comparação entre casos, na dissecação anatômica, na busca por padrões objetivos que pudessem ser generalizados de um corpo para outro. Foucault não descreve esse processo como um progresso simples e neutro — ele mostra como essa nova forma de olhar também trouxe consigo uma nova forma de exercer poder sobre os corpos, através do próprio conhecimento médico.</p>
+
+  <p>É nesse contexto que Foucault vai desenvolver, em obras posteriores, o conceito de biopolítica — um termo que descreve uma mudança histórica mais ampla na forma como o poder político passa a operar a partir da modernidade. Em vez de um poder que apenas pune ou executa (o poder de "fazer morrer" que caracterizava formas mais antigas de soberania), o Estado moderno desenvolve um interesse crescente e sistemático em administrar, otimizar e regular a vida da população como um todo: taxas de natalidade e mortalidade, condições de saúde pública, expectativa de vida, higiene urbana. É um poder que se concentra em "fazer viver" a população — gerenciando-a, estatisticamente e institucionalmente, como um corpo coletivo a ser cuidado, mas também controlado.</p>
+
+  <p>Essa análise leva Foucault a identificar o nascimento de algo que ele chama de medicina social: um tipo de saber e de prática médica que deixa de se preocupar apenas com o corpo individual do doente, e passa a se preocupar também com a saúde da população como um todo, entendida como um objeto de governo. Hospitais, campanhas de vacinação, estatísticas de saúde pública, políticas de saneamento — todos esses elementos, que hoje parecem óbvios e benéficos (e frequentemente são), nascem historicamente ligados a esse interesse do Estado moderno em administrar a vida da população, não apenas curar indivíduos isolados.</p>
+
+  <p>O ponto mais provocador de Foucault, e o que mais interessa a este curso, não é negar os benefícios reais que a medicina social trouxe — redução de epidemias, aumento da expectativa de vida, melhoria geral das condições sanitárias. É chamar atenção para o fato de que todo esse avanço também trouxe consigo novas formas de controle sobre os corpos: quanto mais a saúde da população se torna objeto de gestão estatal, mais o corpo individual passa a ser monitorado, classificado, comparado a padrões estatísticos, e submetido a intervenções que, mesmo bem-intencionadas, carregam também uma dimensão de poder e controle. Essa ambivalência — a medicina social como benefício genuíno e, ao mesmo tempo, como forma de poder sobre os corpos — vai ser aprofundada nas próximas duas aulas deste encontro, primeiro com o nascimento do hospital moderno, depois com o conceito de olhar clínico.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um posto de saúde implementa um sistema de acompanhamento nutricional de todas as crianças da região, registrando peso e altura periodicamente numa base de dados nacional, com o objetivo de identificar precocemente casos de desnutrição e obesidade infantil. O sistema tem um benefício real e mensurável: permite intervenções precoces que evitam agravamentos graves de saúde.</p>
+    <p>Ao mesmo tempo, o mesmo sistema transforma o corpo de cada criança em um dado estatístico comparável a uma média populacional, sujeito a classificações ("dentro" ou "fora" da curva esperada) que podem gerar ansiedade em famílias cujos filhos fogem, por razões legítimas e individuais, do padrão estatístico geral. É exatamente essa dupla face — benefício coletivo genuíno e, simultaneamente, uma nova forma de vigilância sobre o corpo individual — que a análise de Foucault sobre a medicina social ajuda a enxergar com clareza.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Você consegue pensar em uma política de saúde pública que traga, ao mesmo tempo, benefício coletivo real e alguma forma de controle ou vigilância sobre o corpo individual?</li>
+      <li>Por que Foucault insiste em não tratar o avanço da medicina social como um progresso puramente neutro e benéfico, mesmo reconhecendo seus benefícios reais?</li>
+      <li>De que forma a ideia de biopolítica — o Estado administrando a vida da população através de estatísticas e políticas de saúde — ainda está presente no seu cotidiano ou no sistema de saúde que você conhece?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

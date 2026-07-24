@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bourdieu: habitus, campo e capital — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:37.5%; /* encontro 6 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 2 · Encontro 6 · Aula 1</div>
+  <h1>Bourdieu: habitus, campo e capital</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Compreender os três conceitos centrais de Pierre Bourdieu — habitus, campo e capital — como ferramentas para entender como a desigualdade social se reproduz de forma quase invisível, inclusive através do próprio corpo.
+  </div>
+
+  <p>Encerramos o Bloco 2 dos clássicos da sociologia com Pierre Bourdieu (1930-2002), sociólogo francês cuja obra é, em boa parte, um esforço para explicar um enigma que atravessa todos os autores estudados até aqui: por que a desigualdade social se reproduz, geração após geração, mesmo em sociedades que formalmente garantem igualdade de direitos e oportunidades? A resposta de Bourdieu passa por três conceitos que funcionam como um conjunto — habitus, campo e capital —, apresentados de forma condensada e acessível no capítulo introdutório de sua obra <em>O Poder Simbólico</em> (1989).</p>
+
+  <p>O <strong>habitus</strong> é talvez o conceito mais original de Bourdieu. Trata-se de um sistema de disposições — jeitos de pensar, sentir, perceber e agir — que a pessoa incorpora ao longo da vida, principalmente na infância, a partir da posição social em que nasceu e foi criada. O habitus não é uma regra consciente que seguimos deliberadamente; é algo que se torna parte de nós, tão automático quanto um reflexo, mas que na verdade foi formado socialmente. É por isso que Bourdieu descreve o habitus como "estruturas estruturadas predispostas a funcionar como estruturas estruturantes": ele é formado pela estrutura social em que crescemos, e depois passa a estruturar, de dentro para fora, como agimos e reagimos ao mundo, muitas vezes sem que percebamos essa origem social.</p>
+
+  <p>O <strong>campo</strong> é o espaço social específico em que as pessoas competem por recursos e reconhecimento — o campo da medicina, o campo acadêmico, o campo artístico, cada um com suas próprias regras, hierarquias e formas de prestígio. Cada campo funciona um pouco como um jogo com regras próprias: o que conta como "jogar bem" dentro do campo médico não é o mesmo que conta como "jogar bem" dentro do campo artístico. Para se sair bem num campo, é preciso ter um habitus compatível com as regras daquele campo — o que explica por que pessoas vindas de determinados contextos sociais se adaptam mais facilmente a certos campos profissionais do que outras.</p>
+
+  <p>O <strong>capital</strong>, para Bourdieu, não se limita ao dinheiro (capital econômico) — existem outras formas de capital igualmente decisivas para a posição social de uma pessoa. O capital cultural inclui conhecimento, formação, domínio de uma linguagem culta, familiaridade com certos códigos de comportamento — frequentemente adquiridos na família de origem, antes mesmo da escola. O capital social é a rede de relações e conexões que uma pessoa pode mobilizar. Todos esses capitais podem ser convertidos entre si e, principalmente, transmitidos entre gerações, ainda que de forma menos visível do que a herança de dinheiro — o que ajuda a explicar por que a desigualdade social é tão persistente ao longo do tempo, mesmo quando as leis formais garantem igualdade de oportunidades.</p>
+
+  <p>A grande contribuição de Bourdieu para entender a desigualdade é mostrar que ela não se reproduz apenas por barreiras econômicas explícitas, mas também por essa camada mais sutil e menos visível do habitus e do capital cultural — que faz com que pessoas de origens sociais diferentes se sintam "em casa" ou "deslocadas" em determinados ambientes, mesmo quando formalmente têm acesso igual a eles. Essa lente é especialmente útil para entender uma questão que vamos explorar na próxima aula: como o próprio corpo — sua postura, seus gestos, sua forma de ocupar o espaço, sua relação com a própria saúde — carrega, incorporadas, as marcas do habitus de classe.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Dois estudantes ingressam no mesmo curso de graduação em enfermagem, com notas de entrada equivalentes. Um deles vem de uma família em que os pais são profissionais de nível superior, com livros em casa desde a infância, hábito de leitura e familiaridade com o vocabulário técnico e acadêmico. O outro é o primeiro da família a chegar à universidade, sem essa mesma bagagem cultural prévia.</p>
+    <p>Formalmente, os dois têm acesso igual ao mesmo curso. Mas o primeiro estudante carrega um capital cultural que facilita sua adaptação ao campo acadêmico — domínio da linguagem esperada, familiaridade com a forma de estudar cobrada, à vontade para participar de discussões em sala. O segundo pode ter exatamente a mesma capacidade intelectual, mas precisa investir um esforço adicional só para se familiarizar com códigos que, para o colega, já eram naturais. Essa diferença de ponto de partida, invisível nas notas formais de ingresso, é exatamente o que os conceitos de Bourdieu ajudam a nomear.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Você consegue identificar, na sua própria trajetória, algum elemento de habitus ou capital cultural que facilitou (ou dificultou) sua adaptação a algum ambiente — escolar, universitário, profissional?</li>
+      <li>Por que a reprodução da desigualdade através do habitus e do capital cultural pode ser mais difícil de perceber (e de combater) do que a desigualdade puramente econômica?</li>
+      <li>De que forma o "campo" da saúde (hospitais, universidades de medicina e enfermagem, conselhos profissionais) pode favorecer pessoas com determinado habitus de origem, mesmo sem intenção explícita de excluir ninguém?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solidariedade mecânica e orgânica — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:31.25%; /* encontro 5 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 2 · Encontro 5 · Aula 2</div>
+  <h1>Solidariedade mecânica e orgânica: por que cuidamos uns dos outros de formas diferentes</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Compreender a distinção de Durkheim entre solidariedade mecânica e solidariedade orgânica, e reconhecer como essa distinção ajuda a entender diferentes formas de organização do cuidado, da comunidade tradicional ao sistema de saúde especializado moderno.
+  </div>
+
+  <p>Na aula anterior deste encontro, vimos que Durkheim descreve o fato social como algo exterior, coercitivo e geral — uma força que nos ultrapassa mesmo quando não percebemos sua presença. Hoje vamos aprofundar um dos conceitos mais férteis que Durkheim desenvolveu a partir dessa ideia: a distinção entre dois tipos de solidariedade que unem uma sociedade, apresentada principalmente em sua obra <em>Da Divisão do Trabalho Social</em> (1893) e retomada em <em>As Regras do Método Sociológico</em>. Entender essa distinção ajuda a explicar por que sociedades diferentes — e até setores diferentes de uma mesma sociedade — organizam o cuidado mútuo de formas muito distintas.</p>
+
+  <p>Durkheim chama de <strong>solidariedade mecânica</strong> o tipo de coesão social típico de sociedades pequenas, pouco diferenciadas internamente, em que as pessoas se parecem muito umas com as outras: fazem tarefas semelhantes, compartilham as mesmas crenças, os mesmos valores, a mesma forma de ver o mundo. A coesão, nesse tipo de sociedade, vem justamente da semelhança — como peças mecânicas idênticas que se encaixam porque são parecidas. Nessas sociedades, o indivíduo tem pouca margem de diferenciação em relação ao grupo: a consciência coletiva (o conjunto de crenças e valores partilhados) é forte e ocupa quase todo o espaço da vida das pessoas.</p>
+
+  <p>Já a <strong>solidariedade orgânica</strong> é típica de sociedades maiores, mais complexas, marcadas por uma divisão do trabalho intensa: cada pessoa se especializa numa função diferente, ninguém sabe fazer tudo sozinho, e é justamente essa diferença — não a semelhança — que gera interdependência. Assim como os órgãos de um corpo são diferentes entre si, mas dependem uns dos outros para o organismo funcionar, numa sociedade de solidariedade orgânica cada indivíduo depende de muitos outros, desconhecidos e diferentes de si, para sobreviver: o médico depende do agricultor que produz seu alimento, que depende do motorista que transporta a produção, que depende do mecânico que conserta o veículo, e assim por diante. A coesão social passa a vir da complementaridade das diferenças, não da semelhança.</p>
+
+  <p>Essa distinção é diretamente útil para entender a organização do cuidado em saúde. Numa comunidade pequena e tradicional, de solidariedade predominantemente mecânica, o cuidado costuma ser difuso: qualquer pessoa mais velha pode ser chamada a ajudar num parto, cuidar de um doente, orientar sobre uma erva medicinal — porque o conhecimento de cuidado, assim como a maior parte do conhecimento social, é compartilhado de forma relativamente igual entre os membros do grupo. Já num sistema de saúde moderno, marcado por forte divisão do trabalho — médicos de diferentes especialidades, enfermagem, farmácia, fisioterapia, nutrição, cada categoria com um conhecimento técnico específico que as outras não dominam por completo — o cuidado só é possível através dessa mesma lógica de solidariedade orgânica: nenhum profissional sozinho dá conta de cuidar bem de um paciente complexo, e é a interdependência entre especialidades diferentes que sustenta o sistema.</p>
+
+  <p>Um ponto de atenção importante: Durkheim não via a solidariedade orgânica como superior ou inferior à mecânica — via-as como respostas diferentes ao mesmo problema (como manter a coesão de um grupo), adequadas a contextos sociais diferentes. Para quem vai atuar em saúde, essa neutralidade tem uma consequência prática: pacientes vindos de comunidades organizadas mais por solidariedade mecânica — onde o cuidado é compartilhado, comunitário, pouco especializado — podem estranhar, à primeira vista, um sistema de saúde extremamente especializado, fragmentado entre muitos profissionais diferentes que eles nunca viram antes e que não se conhecem entre si. Esse estranhamento não é falta de adaptação individual; é o encontro entre duas lógicas de solidariedade genuinamente diferentes, que exige do profissional de saúde um esforço de tradução e acolhimento, não apenas de correção.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Uma família vinda de uma pequena comunidade rural chega a um hospital urbano de grande porte para o parto de uma gestante de alto risco. A família estranha profundamente que, ao longo da internação, a gestante seja atendida por uma sucessão de profissionais diferentes — obstetra, anestesista, enfermagem obstétrica, neonatologista — cada um cuidando de uma parte específica do processo, sem que nenhum deles pareça "responsável pelo todo" da forma como a parteira da comunidade era.</p>
+    <p>Na comunidade de origem, o parto era acompanhado por uma única pessoa de confiança, que conhecia a gestante havia anos — solidariedade mecânica, baseada em proximidade e semelhança. No hospital, o cuidado depende de uma cadeia de especialistas interdependentes que nunca se encontraram antes daquele parto — solidariedade orgânica, baseada em divisão do trabalho. Nenhuma das duas lógicas é errada; reconhecer a diferença ajuda a equipe a explicar melhor o processo à família, reduzindo a sensação de despersonalização que a fragmentação pode gerar.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Você já observou, num ambiente de saúde ou fora dele, uma situação de solidariedade predominantemente mecânica (baseada em semelhança e proximidade) e outra de solidariedade orgânica (baseada em especialização e interdependência)? Descreva as duas.</li>
+      <li>Que desafios específicos a solidariedade orgânica (típica dos grandes sistemas de saúde) traz para a experiência do paciente, que a solidariedade mecânica normalmente não traria?</li>
+      <li>Como um profissional de saúde pode ajudar a "traduzir" a lógica de um sistema de solidariedade orgânica para um paciente ou família mais habituados à solidariedade mecânica de sua comunidade de origem?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

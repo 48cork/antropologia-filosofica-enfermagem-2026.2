@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prática: racialização do corpo num caso real — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:62.5%; /* encontro 10 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 5 · Encontro 10 · Aula 3</div>
+  <h1>Prática: identificando racialização do corpo em um caso ou notícia real</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Encerrar o Encontro 10 com um exercício prático de análise, aplicando os conceitos de racialização do corpo e racismo estrutural a casos e notícias reais sobre saúde, treinando o olhar crítico que vai ser necessário na prática profissional.
+  </div>
+
+  <p>Nas duas aulas anteriores, construímos duas ferramentas conceituais complementares: a racialização do corpo como processo social que atribui significado desigual a características físicas, e o racismo estrutural como padrão institucional de desigualdade que se sustenta independentemente da intenção individual de cada profissional. Esta última aula do encontro propõe transformar essas ferramentas em um método prático de análise, aplicável a situações reais que qualquer profissional de saúde pode encontrar ao longo da carreira — ou já ter encontrado em notícias, estágios ou na própria experiência pessoal.</p>
+
+  <p>O método de análise proposto tem três perguntas centrais, que podem ser aplicadas a qualquer caso concreto ou notícia sobre saúde envolvendo desigualdade racial. Primeiro: existe uma diferença mensurável de tratamento, acesso ou desfecho entre grupos raciais diferentes na situação analisada? Essa pergunta exige atenção a dados e padrões, não apenas a impressões isoladas — um único caso pode ter explicações específicas, mas um padrão que se repete de forma consistente já indica algo estrutural, não apenas individual. Segundo: existe alguma justificativa biológica válida para essa diferença, ou ela se explica melhor por fatores sociais e históricos? Como já vimos, raça não é uma categoria biológica sólida, então qualquer explicação puramente biológica para diferenças de saúde entre grupos raciais deve ser questionada com cuidado. Terceiro: que mecanismos sociais e institucionais concretos (histórico de exclusão, viés implícito de profissionais, desenho de protocolos e políticas de saúde) ajudam a explicar o padrão observado?</p>
+
+  <p>Aplicar esse método de forma sistemática exige um cuidado adicional, para evitar dois erros opostos. O primeiro erro é a negação: recusar-se a ver qualquer padrão de desigualdade racial, atribuindo toda diferença observada a "coincidência" ou a fatores puramente individuais, ignorando a evidência acumulada sobre racismo estrutural em saúde. O segundo erro, menos comum mas também real, é a generalização apressada: concluir, a partir de um único caso isolado, que existe necessariamente um padrão estrutural, sem examinar se há de fato uma repetição consistente que justifique essa conclusão. O exercício de análise crítica exige buscar sempre o equilíbrio entre esses dois riscos — nem negar o que os dados mostram, nem concluir precipitadamente a partir de um único exemplo.</p>
+
+  <p>Esse tipo de análise prática também exige um exercício de autocrítica: ao analisar um caso de possível racialização do corpo, vale sempre perguntar como o próprio observador — inclusive o próprio estudante ou profissional de saúde analisando a situação — pode estar, sem perceber, reproduzindo os mesmos vieses que está tentando identificar no caso analisado. Reconhecer essa possibilidade não paralisa a análise; pelo contrário, torna-a mais honesta e mais útil, porque parte do princípio de que ninguém está automaticamente isento de reproduzir padrões sociais que atravessam toda a sociedade, inclusive quem estuda e denuncia esses mesmos padrões.</p>
+
+  <p>Encerramos aqui a primeira metade do Encontro 10 (Bloco 5) dedicado à racialização do corpo, preparando o terreno para o Encontro 11, que vai ampliar essa análise para os determinantes sociais da saúde de forma mais geral — incluindo classe social, território e outros fatores que, combinados com a raça, ajudam a explicar por que a saúde não é distribuída de forma igual entre diferentes grupos da população brasileira.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um grupo de estudantes de enfermagem, como exercício de disciplina, analisa uma notícia sobre disparidade racial em atendimentos de emergência obstétrica. Aplicando o método de três perguntas: primeiro, identificam que a notícia apresenta dados consistentes ao longo de vários anos, não um caso isolado; segundo, descartam qualquer explicação biológica válida para a diferença, já que as condições obstétricas analisadas não têm base racial biológica reconhecida; terceiro, investigam e encontram, nas próprias fontes da notícia, referências a fatores sociais como menor acesso a pré-natal de qualidade e histórico de desconfiança em relação ao sistema de saúde entre as populações mais afetadas.</p>
+    <p>Ao final do exercício, o grupo percebe que a análise cuidadosa, seguindo as três perguntas, produz uma conclusão muito mais sólida e defensável do que uma reação apressada, seja de negação, seja de generalização precipitada.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Escolha uma notícia ou caso real (ou relatado por alguém próximo) sobre desigualdade racial em saúde e aplique as três perguntas do método apresentado nesta aula. O que você conclui?</li>
+      <li>Por que é importante evitar tanto a negação de padrões estruturais quanto a generalização apressada a partir de um único caso isolado?</li>
+      <li>De que forma você pode incorporar, na sua própria prática futura, o hábito de questionar se um padrão de atendimento observado pode estar relacionado à racialização do corpo, mesmo sem intenção consciente de discriminação?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

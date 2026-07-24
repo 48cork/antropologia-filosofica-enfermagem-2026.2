@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Índice de Aulas — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  a{color:inherit;}
+
+  .hero{
+    padding:72px 24px 48px;
+    text-align:center;
+    background:linear-gradient(180deg, var(--surface) 0%, var(--bg) 100%);
+    border-bottom:1px solid var(--rule);
+  }
+  .hero-badge{
+    display:inline-block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    border:1px solid var(--rule);
+    border-radius:6px;
+    padding:5px 16px;
+    margin-bottom:22px;
+  }
+  .hero h1{
+    font-family:"Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:clamp(2rem, 5vw, 2.8rem);
+    line-height:1.2;
+    max-width:640px;
+    margin:0 auto 14px;
+    color:var(--ink);
+  }
+  .hero p{
+    font-family:"Inter", system-ui, sans-serif;
+    color:var(--ink-muted);
+    font-size:1rem;
+    max-width:520px;
+    margin:0 auto 28px;
+  }
+  .meta-row{display:flex; flex-wrap:wrap; justify-content:center; gap:10px;}
+  .meta-pill{
+    font-family:"Inter", system-ui, sans-serif;
+    background:var(--surface);
+    border:1px solid var(--rule);
+    border-radius:6px;
+    padding:5px 14px;
+    font-size:12.5px;
+    color:var(--ink-muted);
+  }
+
+  .wrapper{max-width:780px; margin:0 auto; padding:56px 24px 100px;}
+
+  .block-label{
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin:44px 0 16px;
+  }
+  .block-label:first-child{margin-top:0;}
+
+  .encontro-block{
+    background:var(--surface);
+    border:1px solid var(--rule);
+    border-radius:10px;
+    padding:22px 24px;
+    margin-bottom:16px;
+  }
+  .encontro-head{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:14px;
+    padding-bottom:14px;
+    border-bottom:1px solid var(--rule);
+  }
+  .encontro-num{
+    flex-shrink:0;
+    width:38px;
+    height:38px;
+    border-radius:8px;
+    background:var(--gold);
+    opacity:0.85;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:13px;
+    font-weight:700;
+    color:var(--bg);
+  }
+  .encontro-head h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.12rem;
+    font-weight:600;
+    color:var(--ink);
+    margin:0;
+    line-height:1.3;
+  }
+
+  .aula-list{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:2px;}
+  .aula-list li a{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding:10px 10px;
+    border-radius:6px;
+    text-decoration:none;
+    transition:background .15s;
+  }
+  .aula-list li a:hover{background:var(--surface-2);}
+  .aula-list li a:hover .aula-title{color:var(--gold);}
+  .aula-tag{
+    flex-shrink:0;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:10.5px;
+    font-weight:600;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+    color:var(--ink-muted);
+    background:var(--surface-2);
+    border:1px solid var(--rule);
+    border-radius:5px;
+    padding:3px 8px;
+    min-width:56px;
+    text-align:center;
+  }
+  .aula-title{
+    font-size:0.98rem;
+    color:var(--ink);
+    line-height:1.5;
+    transition:color .15s;
+  }
+
+  .site-footer{
+    margin-top:56px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    justify-content:center;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.85rem;
+  }
+  .site-footer a{color:var(--ink-muted); text-decoration:none;}
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+
+  @media (max-width: 640px){
+    .wrapper{padding:40px 16px 80px;}
+    .hero{padding:56px 18px 40px;}
+    .encontro-block{padding:18px 16px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-badge">Antropologia Filosófica · Enfermagem · 2026.2</div>
+  <h1>Índice de Aulas</h1>
+  <p>16 encontros, 48 aulas — clique em qualquer título abaixo para abrir o texto completo da aula.</p>
+  <div class="meta-row">
+    <span class="meta-pill">16 encontros</span>
+    <span class="meta-pill">48 aulas</span>
+    <span class="meta-pill">9 blocos temáticos</span>
+    <span class="meta-pill">1 projeto de prática</span>
+  </div>
+</div>
+
+<div class="wrapper">
+
+  <div class="block-label">Bloco 1 · Fundamentos</div>
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">01</div>
+      <h2>O Humano e a Guinada Sociológica</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro01-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">O que é o humano? De Kant à leitura sociológica do humano como ser social</span></a></li>
+      <li><a href="encontro01-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">A guinada sociológica: por que o "humano" também é produto da sociedade, não só da razão</span></a></li>
+      <li><a href="encontro01-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Por que essa pergunta importa para quem vai cuidar de pessoas</span></a></li>
+    </ul>
+  </div>
+
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">02</div>
+      <h2>Natureza e Cultura</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro02-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">Natureza e cultura: o híbrido biológico-cultural</span></a></li>
+      <li><a href="encontro02-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">Como a cultura molda o que sentimos como "normal" no corpo e na doença</span></a></li>
+      <li><a href="encontro02-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Prática: identificando o que é "natureza" e o que é "cultura" numa rotina de cuidado</span></a></li>
+    </ul>
+  </div>
+
+  <div class="block-label">Bloco 2 · Clássicos da Sociologia</div>
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">03</div>
+      <h2>Marx: Corpo e Trabalho</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro03-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">Marx: corpo, trabalho e alienação</span></a></li>
+      <li><a href="encontro03-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">O trabalho em saúde também aliena? Rotina, plantão e exaustão profissional</span></a></li>
+      <li><a href="encontro03-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">O corpo do trabalhador e o corpo do paciente: duas faces da mesma lógica produtiva</span></a></li>
+    </ul>
+  </div>
+
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">04</div>
+      <h2>Weber: Ação Social e Dominação</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro04-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">Weber: ação social e o sentido que damos ao que fazemos</span></a></li>
+      <li><a href="encontro04-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">Tipos de dominação (tradicional, carismática, racional-legal) aplicados ao ambiente de saúde</span></a></li>
+      <li><a href="encontro04-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Quem manda numa enfermaria? Autoridade médica, hierarquia e legitimidade</span></a></li>
+    </ul>
+  </div>
+
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">05</div>
+      <h2>Durkheim: Fato Social e Solidariedade</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro05-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">Durkheim: fato social — o que nos ultrapassa e nos constrange</span></a></li>
+      <li><a href="encontro05-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">Solidariedade mecânica e orgânica: por que cuidamos uns dos outros de formas diferentes</span></a></li>
+      <li><a href="encontro05-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Durkheim e a saúde coletiva: a doença como fenômeno social, não só individual</span></a></li>
+    </ul>
+  </div>
+
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">06</div>
+      <h2>Bourdieu: Habitus e Capital</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro06-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">Bourdieu: habitus, campo e capital</span></a></li>
+      <li><a href="encontro06-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">O corpo como capital incorporado: postura, saúde e classe social</span></a></li>
+      <li><a href="encontro06-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Prática: o habitus de quem cuida e o habitus de quem é cuidado</span></a></li>
+    </ul>
+  </div>
+
+  <div class="block-label">Bloco 3 · Bioética</div>
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">07</div>
+      <h2>Potter e Jahr: o Nascimento da Bioética</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro07-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">O nascimento do campo: Van Rensselaer Potter e a "ponte para o futuro"</span></a></li>
+      <li><a href="encontro07-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">Fritz Jahr: o precursor esquecido da bioética (1927)</span></a></li>
+      <li><a href="encontro07-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Por que a bioética nasce como resposta a um mundo tecnocientífico</span></a></li>
+    </ul>
+  </div>
+
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">08</div>
+      <h2>Relatório Belmont e a Bioética no Brasil</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro08-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">O Relatório Belmont (1978) e os princípios da bioética</span></a></li>
+      <li><a href="encontro08-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">A consolidação acadêmica da bioética no Brasil</span></a></li>
+      <li><a href="encontro08-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Bioética na prática de enfermagem: autonomia, consentimento, cuidado</span></a></li>
+    </ul>
+  </div>
+
+  <div class="block-label">Bloco 4 · Foucault</div>
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">09</div>
+      <h2>Biopolítica, Hospital e Olhar Clínico</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro09-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">Foucault: biopolítica e o nascimento da medicina social</span></a></li>
+      <li><a href="encontro09-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">O nascimento do hospital como instituição de controle e cuidado</span></a></li>
+      <li><a href="encontro09-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">O "olhar clínico": vantagens e riscos de reduzir o paciente a um caso</span></a></li>
+    </ul>
+  </div>
+
+  <div class="block-label">Bloco 5 · Corpo, Raça e Estrutura Social</div>
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">10</div>
+      <h2>Racialização do Corpo</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro10-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">O corpo como território: introdução à racialização do corpo</span></a></li>
+      <li><a href="encontro10-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">Raça e saúde: como o racismo estrutural aparece nos dados de saúde</span></a></li>
+      <li><a href="encontro10-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Prática: identificando racialização do corpo em um caso ou notícia real</span></a></li>
+    </ul>
+  </div>
+
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">11</div>
+      <h2>Determinantes Sociais da Saúde</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro11-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">Determinantes sociais da saúde: o que a Comissão Nacional revelou sobre o Brasil</span></a></li>
+      <li><a href="encontro11-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">Classe, estrutura social e adoecimento: quem adoece mais e por quê</span></a></li>
+      <li><a href="encontro11-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Aplicando os determinantes sociais à rotina de um posto de saúde</span></a></li>
+    </ul>
+  </div>
+
+  <div class="block-label">Bloco 6 · Pesquisa Empírica Própria: Quilombolas</div>
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">12</div>
+      <h2>Quilombolas: Corpo, Território e Saúde</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro12-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">Quilombolas: corpo, território e saúde — apresentação do estudo de caso</span></a></li>
+      <li><a href="encontro12-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">Pesquisa própria: o que anos de pesquisa em comunidades quilombolas revelam sobre saúde e desigualdade</span></a></li>
+      <li><a href="encontro12-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Prática: conectando os conceitos do curso à realidade quilombola apresentada</span></a></li>
+    </ul>
+  </div>
+
+  <div class="block-label">Bloco 7 · Institucionalização e Crise Psíquica</div>
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">13</div>
+      <h2>Manicômios e o Holocausto Brasileiro</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro13-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">Manicômios e institucionalização: o que a sociologia das instituições totais ensina</span></a></li>
+      <li><a href="encontro13-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">O Holocausto Brasileiro: o caso do Hospital Colônia de Barbacena</span></a></li>
+      <li><a href="encontro13-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Por que isso ainda importa: institucionalização, poder e o risco de desumanização no cuidado</span></a></li>
+    </ul>
+  </div>
+
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">14</div>
+      <h2>Crise Psíquica Comparada: Brasil, Irlanda e Inglaterra</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro14-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">Hospitalização psiquiátrica comparada: o que a comparação entre países revela</span></a></li>
+      <li><a href="encontro14-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">Caso real do artigo próprio: Brasil, Irlanda e Inglaterra na crise psíquica (2019-2023)</span></a></li>
+      <li><a href="encontro14-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Síntese: da institucionalização de Barbacena à comparação internacional contemporânea</span></a></li>
+    </ul>
+  </div>
+
+  <div class="block-label">Bloco 8 · Direito à Saúde</div>
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">15</div>
+      <h2>A Construção do SUS</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro15-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">Direito à saúde e políticas públicas: a construção do SUS</span></a></li>
+      <li><a href="encontro15-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">Integralidade e desigualdade de acesso: entre o princípio e a prática</span></a></li>
+      <li><a href="encontro15-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Prática: mapeando barreiras de acesso num serviço de saúde real ou hipotético</span></a></li>
+    </ul>
+  </div>
+
+  <div class="block-label">Bloco 9 · Síntese</div>
+  <div class="encontro-block">
+    <div class="encontro-head">
+      <div class="encontro-num">16</div>
+      <h2>Síntese do Curso e Fechamento</h2>
+    </div>
+    <ul class="aula-list">
+      <li><a href="encontro16-aula1.html"><span class="aula-tag">Aula 1</span><span class="aula-title">Integralidade biopsicossocial revisitada sociologicamente</span></a></li>
+      <li><a href="encontro16-aula2.html"><span class="aula-tag">Aula 2</span><span class="aula-title">Do "o que é o humano?" (Encontro 1) ao "por que cuidar é um ato social"</span></a></li>
+      <li><a href="encontro16-aula3.html"><span class="aula-tag">Aula 3</span><span class="aula-title">Encerramento: apresentação dos projetos de prática e fechamento do curso</span></a></li>
+    </ul>
+  </div>
+
+  <div class="site-footer">
+    <a href="../apresentacao.html">← Apresentação do curso</a>
+    <span class="sep">·</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

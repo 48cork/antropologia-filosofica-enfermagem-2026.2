@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aplicando os determinantes sociais a um posto de saúde — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:68.75%; /* encontro 11 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 5 · Encontro 11 · Aula 3</div>
+  <h1>Aplicando os determinantes sociais à rotina de um posto de saúde</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Encerrar o Bloco 5 com um exercício prático de aplicação do modelo de determinantes sociais da saúde à rotina concreta de um posto de saúde, mostrando como essa lente pode orientar decisões cotidianas de cuidado, não apenas grandes políticas públicas.
+  </div>
+
+  <p>Ao longo do Encontro 11, apresentamos o modelo de determinantes sociais da saúde sistematizado pela CNDSS e aprofundamos o papel específico da classe social nesse processo. Esta última aula do bloco tem um objetivo deliberadamente prático: mostrar que o conceito de determinantes sociais não é útil apenas para desenhar grandes políticas públicas nacionais — ele também pode, e deve, orientar decisões concretas do cotidiano de um posto de saúde, no nível mais próximo e imediato do cuidado.</p>
+
+  <p>Um primeiro exemplo prático diz respeito ao próprio acolhimento inicial do paciente. Um posto de saúde atento aos determinantes sociais não se limita a perguntar "qual é o seu sintoma?" — amplia a escuta para perguntas que ajudam a identificar fatores sociais relevantes: onde a pessoa mora, em que condições, se tem acesso regular a alimentação adequada, se seu trabalho (formal ou informal) impõe restrições de horário ou riscos específicos à saúde. Essa escuta ampliada não substitui a avaliação clínica tradicional — ela a complementa, permitindo que a equipe compreenda não apenas o sintoma isolado, mas o contexto social mais amplo que pode estar produzindo ou agravando aquele sintoma.</p>
+
+  <p>Um segundo exemplo prático diz respeito à forma como as orientações de saúde são dadas. Uma orientação genérica — "coma mais frutas e verduras", "faça caminhadas regulares", "reduza o estresse" — pode ser tecnicamente correta e, ao mesmo tempo, praticamente inviável para um paciente cujo determinante social de renda não permite comprar alimentos frescos regularmente, cujo bairro não tem espaços seguros para caminhada, ou cuja rotina de trabalho não deixa tempo livre real. Um posto de saúde atento aos determinantes sociais ajusta suas orientações à realidade concreta de cada paciente, buscando alternativas viáveis dentro das condições sociais reais que ele enfrenta, em vez de repetir recomendações genéricas que ignoram essas condições.</p>
+
+  <p>Um terceiro exemplo prático, mais estrutural, diz respeito ao próprio funcionamento do posto de saúde como instituição inserida numa comunidade específica. Uma equipe atenta aos determinantes sociais não espera passivamente que os pacientes cheguem até o serviço — ela investe em ações de busca ativa, indo até a comunidade (através de agentes comunitários de saúde, por exemplo) para identificar problemas antes que se agravem, especialmente entre populações que, por barreiras de acesso, tendem a procurar atendimento tardiamente. Essa postura ativa reconhece que os determinantes sociais que dificultam o acesso ao cuidado não vão desaparecer sozinhos — exigem que o próprio serviço de saúde se adapte a eles, em vez de simplesmente esperar que o paciente supere, sozinho, todas as barreiras sociais em seu caminho.</p>
+
+  <p>Encerramos aqui o Bloco 5 do curso, dedicado a corpo, raça e estrutura social. Do conceito geral de racialização do corpo (Encontro 10) ao modelo detalhado de determinantes sociais da saúde e ao papel específico da classe (Encontro 11), construímos um conjunto de ferramentas que preparam diretamente o terreno para o próximo bloco: a pesquisa própria do docente sobre comunidades quilombolas, que vai trazer, de forma concreta e vivida, exatamente os temas de território, raça e determinantes sociais que discutimos aqui de forma mais conceitual.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um posto de saúde de um bairro periférico percebe, através de seus agentes comunitários, que muitas famílias da região não comparecem às consultas de pré-natal com a regularidade recomendada. Em vez de simplesmente registrar essas faltas como "falta de responsabilidade" das gestantes, a equipe investiga os determinantes sociais envolvidos: muitas das gestantes trabalham em empregos informais que não permitem faltas remuneradas, e o horário de funcionamento do posto coincide integralmente com o horário de trabalho da maioria delas.</p>
+    <p>A partir dessa constatação, o posto reorganiza parte de sua agenda para oferecer horários alternativos de atendimento pré-natal, incluindo um turno aos sábados. A adesão aumenta significativamente nos meses seguintes — não porque as gestantes se tornaram mais "responsáveis", mas porque o serviço se ajustou a um determinante social real que antes não era levado em conta.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Você já observou, num estágio ou posto de saúde que conhece, alguma barreira de acesso ligada a determinantes sociais (horário, transporte, renda) que dificultava a adesão dos pacientes ao cuidado recomendado?</li>
+      <li>De que forma uma orientação de saúde tecnicamente correta pode, ainda assim, ser praticamente inviável para um paciente, se não levar em conta seus determinantes sociais concretos? Dê um exemplo.</li>
+      <li>Revendo os dois encontros deste bloco (racialização do corpo e determinantes sociais), que mudança prática você pretende levar para sua futura atuação profissional?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

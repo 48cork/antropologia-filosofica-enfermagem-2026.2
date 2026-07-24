@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Integralidade e desigualdade de acesso — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:93.75%; /* encontro 15 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 8 · Encontro 15 · Aula 2</div>
+  <h1>Integralidade e desigualdade de acesso: entre o princípio e a prática</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Aprofundar o princípio da integralidade do SUS, e reconhecer a distância que frequentemente existe entre esse princípio, tal como formulado na lei, e sua aplicação prática desigual no dia a dia dos serviços de saúde brasileiros.
+  </div>
+
+  <p>Na aula anterior, apresentamos os três princípios centrais da Lei Orgânica da Saúde: universalidade, equidade e integralidade. Hoje aprofundamos especificamente a integralidade, e discutimos algo que qualquer profissional de saúde brasileiro reconhece a partir da prática cotidiana: a distância que frequentemente existe entre o que a lei estabelece como princípio e o que, na realidade concreta de muitos serviços de saúde, efetivamente acontece.</p>
+
+  <p>A integralidade, tal como definida pela Lei nº 8.080/1990, estabelece que a atenção à saúde deve considerar a pessoa em sua totalidade, integrando ações de promoção, proteção e recuperação da saúde, e articulando os diferentes níveis de complexidade do sistema — da atenção básica aos serviços de alta complexidade —, de forma que o cuidado não se fragmente em pedaços desconectados entre si. Esse princípio dialoga diretamente com vários conceitos estudados ao longo deste curso: com a crítica ao olhar clínico reducionista de Foucault (Encontro 9), que alertava para o risco de reduzir o paciente a um "caso" isolado; com os determinantes sociais da saúde (Encontro 11), que exigem olhar para além do sintoma imediato; e com a própria pergunta que abriu este curso, sobre o que é o humano em sua totalidade biológica, psíquica e social.</p>
+
+  <p>Na prática, porém, a integralidade enfrenta obstáculos concretos e bem documentados na organização real de muitos serviços de saúde brasileiros. Um sistema sobrecarregado, com recursos limitados frente a uma demanda ampla, tende a priorizar o atendimento do sintoma mais imediato e urgente, deixando pouco espaço de tempo e de recursos para uma avaliação integral da pessoa. A fragmentação entre diferentes níveis de atenção — atenção básica, especializada, hospitalar — muitas vezes falha na prática, com pacientes enfrentando dificuldade real para que informações e cuidados sejam efetivamente articulados entre um nível e outro, apesar de essa articulação ser exatamente o que o princípio de integralidade exige formalmente.</p>
+
+  <p>Essa distância entre princípio legal e prática cotidiana não deveria ser interpretada como fracasso do próprio conceito de integralidade, nem como prova de que o SUS, enquanto sistema, não funciona — é, antes, um lembrete importante de algo que este curso discutiu desde seus primeiros encontros. Princípios formais, por mais bem formulados que sejam, não se traduzem automaticamente em prática, especialmente quando enfrentam condições materiais desafiadoras (recursos limitados, sobrecarga de demanda) e desigualdades sociais estruturais que atravessam qualquer sistema, por melhor desenhado que seja em teoria. A integralidade, nesse sentido, funciona menos como uma descrição do que sempre acontece, e mais como um horizonte a ser continuamente perseguido, medido e cobrado — inclusive por cada profissional de saúde individual, no espaço concreto em que atua.</p>
+
+  <p>Para quem se forma em enfermagem, essa distinção entre princípio e prática tem uma implicação direta: reconhecer a integralidade como valor a ser ativamente buscado no cotidiano do cuidado, mesmo diante de limitações reais de tempo e recursos — perguntando sempre, na medida do possível, não apenas "qual é o sintoma?", mas também "o que mais está acontecendo na vida dessa pessoa que pode estar relacionado a esse sintoma?". Pequenos gestos concretos de ampliação do olhar, mesmo dentro de uma rotina corrida, são formas práticas e realistas de aproximar, ainda que parcialmente, o princípio legal da integralidade da prática cotidiana do cuidado.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um paciente busca atendimento repetidas vezes numa unidade básica de saúde com queixas físicas recorrentes (dores de cabeça, insônia, cansaço) que não apresentam causa orgânica clara nos exames realizados. Um atendimento fragmentado, focado apenas no sintoma físico imediato, tende a repetir exames e medicações sintomáticas sem investigar mais a fundo. Uma enfermeira, atenta ao princípio da integralidade, decide ampliar a escuta numa consulta específica, e descobre que o paciente está enfrentando uma situação de forte estresse financeiro e conflito familiar que provavelmente está relacionada aos sintomas físicos recorrentes.</p>
+    <p>Esse tipo de escuta ampliada não resolve, sozinha, o problema estrutural do paciente, mas exemplifica como a integralidade pode ser buscada ativamente mesmo dentro de um sistema com recursos limitados, através de pequenos ajustes na forma de conduzir cada atendimento.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Por que a integralidade, apesar de ser um princípio legal estabelecido desde 1990, ainda enfrenta obstáculos práticos significativos na maioria dos serviços de saúde brasileiros?</li>
+      <li>Você já observou, num estágio ou atendimento, uma situação em que a fragmentação entre diferentes níveis de atenção (básica, especializada, hospitalar) prejudicou a continuidade do cuidado de um paciente?</li>
+      <li>Que pequenos gestos concretos, realizáveis mesmo dentro de uma rotina de trabalho corrida, um profissional de enfermagem pode adotar para aproximar sua prática cotidiana do princípio da integralidade?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

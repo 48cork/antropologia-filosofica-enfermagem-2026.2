@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marx: corpo, trabalho e alienação — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:18.75%; /* encontro 3 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 2 · Encontro 3 · Aula 1</div>
+  <h1>Marx: corpo, trabalho e alienação</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Compreender o conceito de trabalho alienado (ou estranhado) em Karl Marx e reconhecer por que o trabalho, mesmo sendo em tese uma expressão da própria humanidade da pessoa, pode se voltar contra ela dentro de determinadas condições sociais.
+  </div>
+
+  <p>Encerramos o Bloco 1 com a ideia de que somos um híbrido biológico-cultural, e anunciamos que os próximos encontros trariam autores que detalham, cada um à sua maneira, como a sociedade concretamente molda esse híbrido. Começamos hoje com Karl Marx (1818-1883), um dos pensadores mais influentes da história moderna, e com um conceito que ele desenvolveu ainda jovem, nos <em>Manuscritos Econômico-Filosóficos</em> de 1844: o trabalho alienado, também traduzido como trabalho estranhado.</p>
+
+  <p>Para entender esse conceito, é preciso primeiro entender o que Marx via como o papel natural do trabalho na vida humana. Para ele, trabalhar — transformar a natureza, produzir algo, deixar uma marca no mundo através do esforço próprio — não é um mal necessário nem apenas um meio de sobreviver: é uma das formas mais importantes pelas quais o ser humano se reconhece como humano, se expressa, desenvolve suas capacidades e se vê refletido naquilo que produziu. Um artesão que constrói um móvel do início ao fim, decide o desenho, escolhe o material, executa cada etapa, vê no objeto final um pedaço de si mesmo. Esse é, para Marx, o trabalho em sua forma mais plena e humanizadora.</p>
+
+  <p>O problema que Marx identifica é que, sob determinadas condições sociais — em particular, no sistema em que ele analisava, o capitalismo industrial —, o trabalho deixa de funcionar assim. Ele descreve quatro formas de estranhamento que se sobrepõem. Primeiro, o trabalhador se torna estranho ao <strong>produto</strong> do seu trabalho: ele produz algo que não lhe pertence, que é imediatamente tomado por outra pessoa (o dono do capital), e que muitas vezes ele nem chega a usar ou a ver por completo. Segundo, ele se torna estranho ao próprio <strong>ato de trabalhar</strong>: em vez de ser uma atividade livre e criativa, o trabalho se torna algo imposto, repetitivo, executado não porque dá prazer ou sentido, mas porque é preciso sobreviver. Terceiro, ele se torna estranho à sua própria <strong>essência humana</strong> (o que Marx chamava de "ser genérico"): a capacidade de criar livremente, que deveria distinguir o trabalho humano do simples instinto animal, é reduzida a mero meio de subsistência. Quarto, ele se torna estranho aos <strong>outros seres humanos</strong>: já que cada trabalhador está competindo ou apenas cruzando funcionalmente com os demais, as relações de trabalho deixam de ser relações de reconhecimento mútuo.</p>
+
+  <p>Um ponto essencial, que costuma passar despercebido numa leitura rápida de Marx: esse processo de alienação não é abstrato, ele acontece através do corpo. É o corpo que se desgasta em jornadas exaustivas, é o corpo que executa movimentos repetitivos sem controle sobre o ritmo ou o sentido daquilo que faz, é o corpo que sente o cansaço que não é apenas físico, mas também existencial — o cansaço de fazer algo que não reconhece como seu. Marx via, com clareza incomum para a época, que a exploração do trabalho não é só uma questão econômica abstrata: ela se inscreve literalmente na carne de quem trabalha.</p>
+
+  <p>Trazer esse conceito para o início da formação em enfermagem pode parecer, à primeira vista, um desvio — afinal, cuidar de alguém parece ser exatamente o oposto do trabalho alienado, já que envolve vínculo humano direto, não a produção impessoal de mercadorias numa linha de montagem. Mas é precisamente essa aparente distância que torna o conceito interessante de investigar com cuidado: será que o trabalho em saúde está imune ao estranhamento que Marx descreveu, ou será que ele pode aparecer, de forma diferente, também dentro de uma profissão de cuidado? Essa é a pergunta que a próxima aula deste mesmo encontro vai enfrentar diretamente.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um trabalhador de uma linha de produção de uma fábrica de eletrônicos realiza, oito horas por dia, o mesmo movimento: encaixar um componente numa placa que passa pela esteira. Ele nunca vê o produto final montado, não decide o ritmo da esteira, não pode alterar o processo, e recebe por hora, independentemente do que aquele componente representa no aparelho final.</p>
+    <p>Pelos critérios de Marx, esse trabalhador está estranhado nos quatro sentidos descritos: do produto (nunca é dele, nem ele o vê pronto), do processo (o ritmo é definido pela máquina, não por ele), da própria capacidade criativa (o movimento é mecânico, sem espaço para decisão), e dos colegas (cada um numa etapa isolada da esteira, sem cooperação real). O esforço físico diário — o corpo que se desgasta — é a marca mais visível de um processo que, para Marx, é ao mesmo tempo econômico e profundamente humano.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Você já viveu ou observou uma situação de trabalho (não necessariamente em saúde) em que se sentiu, ou viu alguém se sentir, "estranho" ao próprio trabalho, no sentido descrito por Marx?</li>
+      <li>Marx dizia que o trabalho, em sua forma plena, deveria expressar a humanidade de quem trabalha. Existe alguma atividade na sua vida (trabalho ou não) em que você sente esse tipo de realização? O que a diferencia do trabalho alienado?</li>
+      <li>Por que Marx insiste que a alienação passa pelo corpo, e não é apenas uma questão "mental" ou "psicológica"? Você concorda com essa ênfase?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

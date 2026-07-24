@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raça e saúde: racismo estrutural nos dados — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:62.5%; /* encontro 10 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 5 · Encontro 10 · Aula 2</div>
+  <h1>Raça e saúde: como o racismo estrutural aparece nos dados de saúde</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Compreender o conceito de racismo estrutural, distinto do preconceito individual, e reconhecer como ele se expressa em padrões mensuráveis e persistentes nos indicadores de saúde da população brasileira.
+  </div>
+
+  <p>Na aula anterior, vimos que a racialização do corpo é um processo social, não um fato biológico, e que ela opera com frequência de forma silenciosa, através de mecanismos parecidos com os que estudamos ao longo de todo o curso. Hoje damos um passo além, introduzindo uma distinção conceitual importante: a diferença entre racismo individual (o preconceito consciente de uma pessoa contra outra, por causa de sua raça) e racismo estrutural (um padrão de desigualdade que se reproduz através das instituições, das políticas e das práticas cotidianas de uma sociedade, mesmo sem que nenhum indivíduo específico tenha a intenção consciente de discriminar).</p>
+
+  <p>Essa distinção é essencial porque muitas pessoas — inclusive profissionais de saúde bem-intencionados, que nunca discriminariam conscientemente um paciente por sua raça — podem, ainda assim, participar da reprodução de um sistema de desigualdade racial estrutural. Isso acontece simplesmente por operarem dentro de instituições, protocolos e padrões de atendimento que foram historicamente construídos sem levar em conta as necessidades específicas de determinados grupos raciais, ou que carregam vieses acumulados ao longo de décadas de prática clínica pouco atenta a essas diferenças. O racismo estrutural não exige um "vilão" consciente para se manter — ele se sustenta pela simples continuidade de práticas institucionais que nunca foram questionadas.</p>
+
+  <p>Essa dinâmica aparece, de forma bastante documentada, nos indicadores de saúde da população brasileira. A Comissão Nacional sobre Determinantes Sociais da Saúde (CNDSS), em seu relatório <em>As Causas Sociais das Iniquidades em Saúde no Brasil</em> (2008) — a primeira comissão nacional do gênero criada no mundo —, reuniu evidências consistentes de que a raça, no Brasil, funciona como um determinante social da saúde com peso próprio, distinto (embora frequentemente sobreposto) da desigualdade de classe: populações negras apresentam, de forma persistente e documentada por diferentes estudos e fontes oficiais de saúde, indicadores piores em áreas como mortalidade materna, acesso a determinados exames e tratamentos, e qualidade geral do atendimento recebido em diferentes níveis do sistema de saúde.</p>
+
+  <p>É importante ser preciso sobre a causalidade envolvida aqui: essas diferenças não acontecem porque existe alguma vulnerabilidade biológica inerente associada à raça — retomando o ponto da aula anterior, raça não é uma categoria biológica válida nesse sentido. As diferenças acontecem porque o racismo estrutural produz, ao longo de gerações, condições sociais desiguais (menor renda média, menor acesso histórico a educação e a serviços de saúde de qualidade, maior exposição a ambientes de risco, experiências acumuladas de atendimento inadequado que geram desconfiança em relação ao sistema de saúde) que, juntas, explicam a diferença nos indicadores de saúde — exatamente o tipo de explicação social que Durkheim já defendia, no Encontro 5, para entender qualquer fenômeno que pareça, à primeira vista, apenas individual ou biológico.</p>
+
+  <p>Para quem se forma em enfermagem, reconhecer o racismo estrutural nos dados de saúde tem uma implicação prática direta: não basta que cada profissional individual evite o preconceito consciente — é preciso também questionar ativamente se os protocolos, os fluxos de atendimento e as práticas institucionais que se seguem no dia a dia estão, sem perceber, reproduzindo um padrão histórico de desatenção a determinados grupos raciais. Essa atenção ativa, e não apenas a ausência de intenção discriminatória, é o que realmente pode começar a reverter um padrão que se sustenta há séculos.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um serviço de maternidade percebe, ao revisar seus próprios registros ao longo de vários anos, que gestantes negras relatam, com frequência maior do que gestantes brancas, sentir que suas queixas de dor durante o trabalho de parto foram menos levadas a sério pela equipe. Nenhum profissional específico reconhece qualquer intenção deliberada de tratar as pacientes de forma diferente — e é provável que, individualmente, nenhum tenha agido com discriminação consciente.</p>
+    <p>Ainda assim, o padrão persiste de forma consistente nos relatos das próprias pacientes, ano após ano. Diante desses dados, a equipe decide revisar seus protocolos de manejo da dor, incluindo treinamento específico sobre viés implícito e novos mecanismos de escuta ativa da queixa de dor de todas as pacientes, independentemente de raça. Esse tipo de resposta institucional — que não busca "culpados" individuais, mas revisa práticas coletivas — é a forma mais eficaz de enfrentar o racismo estrutural, precisamente porque ele não depende de intenção individual para se manter.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Por que é possível que um profissional de saúde, sem qualquer intenção consciente de discriminar, ainda assim contribua para a reprodução do racismo estrutural em sua prática cotidiana?</li>
+      <li>De que forma os dados de saúde, quando analisados de forma sistemática, ajudam a revelar padrões de desigualdade racial que passariam despercebidos numa análise caso a caso?</li>
+      <li>Que mudanças institucionais concretas (protocolos, treinamentos, formas de registro) poderiam ajudar um serviço de saúde a identificar e corrigir padrões de racismo estrutural em sua própria prática?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>

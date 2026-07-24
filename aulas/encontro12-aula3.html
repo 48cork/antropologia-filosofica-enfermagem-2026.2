@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prática: conectando os conceitos do curso à realidade quilombola — Antropologia Filosófica</title>
+<style>
+  :root{
+    --bg: #14161a;
+    --surface: #1c1f26;
+    --surface-2: #21252e;
+    --ink: #e8e6e1;
+    --ink-muted: #9aa0ab;
+    --gold: #c9a227;
+    --teal: #3e7c74;
+    --rule: #2c3038;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height:1.7;
+  }
+  .shell{
+    max-width:760px;
+    margin:0 auto;
+    padding:64px 24px 120px;
+    position:relative;
+  }
+  .arc{
+    position:fixed;
+    left:0; top:0; bottom:0;
+    width:6px;
+    background:var(--surface);
+  }
+  .arc-fill{
+    position:absolute;
+    left:0; top:0;
+    width:100%;
+    height:75%; /* encontro 12 de 16 */
+    background:var(--gold);
+    opacity:0.55;
+  }
+  .eyebrow{
+    font-family: "Inter", system-ui, sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight:600;
+    font-size:2.1rem;
+    line-height:1.25;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .subtitle{
+    color:var(--ink-muted);
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.95rem;
+    margin-bottom:40px;
+  }
+  .objetivo{
+    background:var(--surface);
+    border-left:3px solid var(--gold);
+    padding:18px 22px;
+    border-radius:2px;
+    margin-bottom:48px;
+    font-size:0.98rem;
+  }
+  .objetivo strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  p{
+    margin:0 0 22px;
+    font-size:1.08rem;
+    color:var(--ink);
+  }
+  .caso{
+    background:var(--surface-2);
+    border-left:3px solid var(--teal);
+    padding:24px 26px;
+    border-radius:2px;
+    margin:44px 0;
+  }
+  .caso strong{
+    display:block;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:12px;
+    font-weight:600;
+  }
+  .caso p:last-child{margin-bottom:0;}
+  hr{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:56px 0 36px;
+  }
+  .perguntas h2{
+    font-family:"Fraunces", Georgia, serif;
+    font-size:1.25rem;
+    font-weight:600;
+    margin:0 0 20px;
+  }
+  .perguntas ol{
+    padding-left:0;
+    list-style:none;
+    counter-reset: q;
+  }
+  .perguntas li{
+    counter-increment: q;
+    display:flex;
+    gap:16px;
+    margin-bottom:20px;
+    font-size:1.05rem;
+  }
+  .perguntas li::before{
+    content: counter(q);
+    font-family:"Inter", system-ui, sans-serif;
+    font-weight:600;
+    color:var(--gold);
+    flex-shrink:0;
+    width:24px;
+  }
+  @media (max-width: 600px){
+    .shell{padding:48px 18px 90px;}
+    h1{font-size:1.6rem;}
+  }
+  .site-footer{
+    margin-top:64px;
+    padding-top:24px;
+    border-top:1px solid var(--rule);
+    display:flex;
+    gap:14px;
+    font-family:"Inter", system-ui, sans-serif;
+    font-size:0.82rem;
+  }
+  .site-footer a{
+    color:var(--ink-muted);
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--gold);}
+  .site-footer .sep{color:var(--rule);}
+</style>
+</head>
+<body>
+<div class="arc"><div class="arc-fill"></div></div>
+<div class="shell">
+
+  <div class="eyebrow">Bloco 6 · Encontro 12 · Aula 3</div>
+  <h1>Prática: conectando os conceitos do curso à realidade quilombola apresentada</h1>
+  <div class="subtitle">Antropologia Filosófica — Enfermagem 2026.2</div>
+
+  <div class="objetivo">
+    <strong>Objetivo da aula</strong>
+    Encerrar o Bloco 6 revisando, de forma prática e integrada, como cada um dos conceitos estudados ao longo do curso se manifesta concretamente na realidade das comunidades quilombolas apresentada nas duas aulas anteriores.
+  </div>
+
+  <p>As duas aulas anteriores apresentaram o contexto histórico das comunidades quilombolas e os achados da pesquisa de campo do professor deste curso, conduzida ao longo de mais de uma década em diferentes territórios do Nordeste brasileiro. Esta última aula do encontro propõe um exercício de síntese: revisitar, um a um, os principais conceitos estudados desde o início do curso, e mostrar como cada um deles ilumina algum aspecto específico da realidade quilombola apresentada.</p>
+
+  <p>Comecemos por Marx e o conceito de alienação do trabalho, estudado no Encontro 3. Em comunidades quilombolas cuja subsistência depende diretamente da terra, o trabalho agrícola tradicional tende a manter uma relação menos alienada entre quem trabalha e o produto de seu trabalho — a família planta, cultiva e colhe aquilo que vai consumir ou trocar diretamente, sem a mediação impessoal de uma linha de produção industrial. Mas quando esse território é degradado, ou quando a disputa fundiária impede o pleno uso da terra, essa relação direta e não alienada com o trabalho é justamente o que fica ameaçado — o que ajuda a explicar por que a segurança territorial não é apenas uma questão de propriedade, mas também uma questão de manutenção de uma forma de trabalho e de vida menos alienada.</p>
+
+  <p>Durkheim, com o conceito de fato social e de solidariedade mecânica, também ilumina aspectos importantes dessas comunidades: a forte coesão social, os laços de parentesco e vizinhança, as práticas culturais e religiosas compartilhadas funcionam como fatos sociais que sustentam a identidade coletiva da comunidade. Eles também expressam uma forma de solidariedade mecânica — baseada em semelhança e proximidade —, que difere fortemente da solidariedade orgânica típica dos grandes centros urbanos. Bourdieu, por sua vez, ajuda a entender como o corpo quilombola carrega, incorporado, um habitus formado por gerações de relação direta com aquele território específico — um conhecimento prático sobre a terra, a água, as plantas medicinais, que constitui um capital cultural próprio, muitas vezes não reconhecido nem valorizado pelo sistema de saúde formal quando esses moradores buscam atendimento fora de sua comunidade.</p>
+
+  <p>Foucault e o olhar clínico, estudados no Encontro 9, também têm relevância direta aqui: quando um morador de uma comunidade quilombola busca atendimento num serviço de saúde urbano, corre o risco de ter sua experiência de saúde reduzida a um "caso" clínico isolado, sem que a equipe de saúde compreenda o contexto territorial e cultural mais amplo que molda aquela experiência — exatamente o risco que a aula sobre olhar clínico já havia antecipado. E, finalmente, a racialização do corpo e os determinantes sociais da saúde, estudados no Bloco 5, encontram na realidade quilombola uma de suas expressões mais concretas e mais estudadas no Brasil: raça, território e classe social se combinam de forma particularmente visível nessas comunidades, produzindo um padrão de vulnerabilidade que nenhum conceito isolado seria capaz de explicar sozinho.</p>
+
+  <p>Esse exercício de síntese tem um objetivo além de revisar conteúdo: mostrar que os conceitos estudados ao longo de um curso de antropologia filosófica e sociologia não são compartimentos isolados de conhecimento, mas ferramentas complementares que, quando aplicadas juntas a uma realidade concreta, produzem uma compreensão muito mais rica do que qualquer um deles aplicado sozinho. Essa mesma lógica de aplicação combinada de conceitos é exatamente o que o projeto de prática deste curso vai pedir a cada estudante, ao longo do semestre, quando escolherem seu próprio conceito-guia para interpretar uma observação de campo real.</p>
+
+  <div class="caso">
+    <strong>Caso concreto</strong>
+    <p>Um grupo de estudantes de enfermagem, revisando as pesquisas apresentadas neste encontro, escolhe aplicar simultaneamente dois conceitos — determinantes sociais da saúde e capital incorporado de Bourdieu — para analisar um relato de campo sobre uma família quilombola que enfrenta dificuldade de acesso a atendimento especializado fora de sua comunidade. Usando os determinantes sociais, identificam barreiras de distância, transporte e renda. Usando Bourdieu, identificam também uma barreira de capital cultural: a família não domina os códigos formais (agendamento, encaminhamento, vocabulário técnico) exigidos pelo sistema de saúde urbano.</p>
+    <p>A combinação dos dois conceitos produz uma análise mais completa do que qualquer um deles isoladamente conseguiria oferecer — exatamente o tipo de exercício de síntese que esta aula propõe.</p>
+  </div>
+
+  <hr>
+
+  <div class="perguntas">
+    <h2>Perguntas para discussão</h2>
+    <ol>
+      <li>Escolha dois conceitos estudados neste curso (de autores diferentes) e mostre como, aplicados juntos, eles iluminam algum aspecto da realidade quilombola apresentada neste encontro que nenhum dos dois sozinho explicaria completamente.</li>
+      <li>Por que é importante que um profissional de saúde urbano compreenda o contexto territorial e cultural de um paciente vindo de uma comunidade quilombola, em vez de tratá-lo apenas como "mais um caso"?</li>
+      <li>De que forma este encontro, baseado em pesquisa de campo real, mudou (ou reforçou) sua compreensão sobre a relação entre território, raça e saúde no Brasil?</li>
+    </ol>
+  </div>
+
+  <div class="site-footer">
+    <a href="index.html">&larr; Índice de aulas</a>
+    <span class="sep">&middot;</span>
+    <a href="../manual-boas-praticas.html">Manual de Boas Práticas</a>
+  </div>
+
+</div>
+</body>
+</html>
