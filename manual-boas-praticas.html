@@ -144,10 +144,15 @@
     border-top:1px solid var(--rule);
     margin:56px 0;
   }
+  .table-scroll{
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+    margin:24px 0 0;
+  }
   table.regras{
     width:100%;
+    min-width:420px;
     border-collapse:collapse;
-    margin:24px 0 0;
     font-family:"Inter", system-ui, sans-serif;
     font-size:0.92rem;
   }
@@ -250,25 +255,27 @@
     <p>Aulas funcionam melhor quando todo mundo consegue ouvir, participar e ser ouvido. Comportamentos que atrapalham esse ambiente — como conversas paralelas persistentes, uso indevido do celular já orientado antes, ou desrespeito a colegas e ao professor durante a discussão — podem receber uma advertência.</p>
     <p>A regra de aplicação é progressiva: a primeira advertência é sempre um aviso verbal, sem qualquer impacto na nota. A partir da segunda advertência, cada nova ocorrência gera um desconto de 0,5 ponto na nota de participação, de forma cumulativa ao longo do semestre.</p>
 
-    <table class="regras">
-      <thead>
-        <tr><th>Ocorrência</th><th>Consequência</th></tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td class="ocorrencia">1ª advertência</td>
-          <td>Aviso verbal. Sem desconto na nota.</td>
-        </tr>
-        <tr>
-          <td class="ocorrencia">2ª advertência</td>
-          <td>Desconto de 0,5 ponto na nota de participação.</td>
-        </tr>
-        <tr>
-          <td class="ocorrencia">3ª advertência e seguintes</td>
-          <td>Desconto adicional de 0,5 ponto por ocorrência, cumulativo com as anteriores.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="table-scroll">
+      <table class="regras">
+        <thead>
+          <tr><th>Ocorrência</th><th>Consequência</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="ocorrencia">1ª advertência</td>
+            <td>Aviso verbal. Sem desconto na nota.</td>
+          </tr>
+          <tr>
+            <td class="ocorrencia">2ª advertência</td>
+            <td>Desconto de 0,5 ponto na nota de participação.</td>
+          </tr>
+          <tr>
+            <td class="ocorrencia">3ª advertência e seguintes</td>
+            <td>Desconto adicional de 0,5 ponto por ocorrência, cumulativo com as anteriores.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
     <p>O objetivo dessa progressão não é punir na primeira falha — é dar espaço para que um deslize pontual seja corrigido antes de virar hábito, mantendo ao mesmo tempo uma consequência real para quem repete o comportamento depois de já ter sido avisado.</p>
   </section>

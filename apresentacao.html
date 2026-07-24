@@ -242,10 +242,15 @@
   }
 
   /* --- cronograma --- */
+  .table-scroll{
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+    margin:28px 0 0;
+  }
   table.cronograma{
     width:100%;
+    min-width:560px;
     border-collapse:collapse;
-    margin:28px 0 0;
     font-family:"Inter", system-ui, sans-serif;
     font-size:0.9rem;
   }
@@ -461,38 +466,40 @@
       </div>
     </div>
 
-    <table class="cronograma">
-      <thead>
-        <tr><th>Checkpoint</th><th>Data</th><th>O que entrega</th></tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>C1 — Ambiente e conceito-guia</td>
-          <td class="data">27/10 (Enc. 8)</td>
-          <td>Ambiente de observação definido + autor escolhido, com justificativa breve (3-5 linhas).</td>
-        </tr>
-        <tr>
-          <td>C2 — Observação de campo</td>
-          <td class="data">17/11 (Enc. 11)</td>
-          <td>Registro de campo: o que você viu, quem estava presente, primeiras impressões (ainda sem entrevista).</td>
-        </tr>
-        <tr>
-          <td>C3 — Entrevista guiada</td>
-          <td class="data">01/12 (Enc. 13)</td>
-          <td>Transcrição ou registro da entrevista — perguntas abertas primeiro, fechadas como retomada.</td>
-        </tr>
-        <tr>
-          <td>C4 — Rascunho da análise</td>
-          <td class="data">08/12 (Enc. 14)</td>
-          <td>Texto conectando observação, entrevista e conceito-guia escolhido (rascunho, não versão final).</td>
-        </tr>
-        <tr>
-          <td>Entrega final + Seminário</td>
-          <td class="data">15/12 (Enc. 15)</td>
-          <td>Texto final (2-4 páginas) e apresentação de 5-8 minutos em seminário.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="table-scroll">
+      <table class="cronograma">
+        <thead>
+          <tr><th>Checkpoint</th><th>Data</th><th>O que entrega</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>C1 — Ambiente e conceito-guia</td>
+            <td class="data">27/10 (Enc. 8)</td>
+            <td>Ambiente de observação definido + autor escolhido, com justificativa breve (3-5 linhas).</td>
+          </tr>
+          <tr>
+            <td>C2 — Observação de campo</td>
+            <td class="data">17/11 (Enc. 11)</td>
+            <td>Registro de campo: o que você viu, quem estava presente, primeiras impressões (ainda sem entrevista).</td>
+          </tr>
+          <tr>
+            <td>C3 — Entrevista guiada</td>
+            <td class="data">01/12 (Enc. 13)</td>
+            <td>Transcrição ou registro da entrevista — perguntas abertas primeiro, fechadas como retomada.</td>
+          </tr>
+          <tr>
+            <td>C4 — Rascunho da análise</td>
+            <td class="data">08/12 (Enc. 14)</td>
+            <td>Texto conectando observação, entrevista e conceito-guia escolhido (rascunho, não versão final).</td>
+          </tr>
+          <tr>
+            <td>Entrega final + Seminário</td>
+            <td class="data">15/12 (Enc. 15)</td>
+            <td>Texto final (2-4 páginas) e apresentação de 5-8 minutos em seminário.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
     <div class="caso">
       <strong>Antes de começar</strong>

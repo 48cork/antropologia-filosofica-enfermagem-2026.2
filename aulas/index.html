@@ -131,6 +131,7 @@
     border-radius:6px;
     text-decoration:none;
     transition:background .15s;
+    min-width:0;
   }
   .aula-list li a:hover{background:var(--surface-2);}
   .aula-list li a:hover .aula-title{color:var(--gold);}
@@ -154,6 +155,9 @@
     color:var(--ink);
     line-height:1.5;
     transition:color .15s;
+    flex:1 1 auto;
+    min-width:0;
+    overflow-wrap:break-word;
   }
 
   .site-footer{
